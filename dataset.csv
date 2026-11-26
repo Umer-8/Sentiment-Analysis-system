@@ -1,101 +1,2101 @@
 text,sentiment
-"This is amazing!",Positive
-"I absolutely love this product",Positive
-"Best purchase I've made all year",Positive
-"The service was excellent and fast",Positive
-"I'm so happy with the results",Positive
-"Great quality and worth the price",Positive
-"The staff were incredibly friendly",Positive
-"This exceeded all my expectations",Positive
-"I would highly recommend this to everyone",Positive
-"Fantastic experience from start to finish",Positive
-"The app works perfectly every time",Positive
-"I'm impressed with the build quality",Positive
-"Such a wonderful and smooth experience",Positive
-"The food was delicious and fresh",Positive
-"Everything arrived on time and in great condition",Positive
-"I love how easy it is to use",Positive
-"This made my day so much better",Positive
-"The design is beautiful and modern",Positive
-"Customer support solved my issue instantly",Positive
-"I can't stop recommending this app to friends",Positive
-"The performance is super smooth",Positive
-"This is exactly what I needed",Positive
-"Amazing value for money",Positive
-"The battery life is incredible",Positive
-"I had a great time using this",Positive
-"Worst experience ever",Negative
-"I hate how slow this is",Negative
-"The quality is terrible",Negative
-"This was a complete waste of money",Negative
-"I'm extremely disappointed with the service",Negative
-"The app keeps crashing constantly",Negative
-"Customer support was rude and unhelpful",Negative
-"This product broke after one use",Negative
-"I regret buying this",Negative
-"The food was cold and tasteless",Negative
-"Nothing about this works properly",Negative
-"The delivery was late and damaged",Negative
-"This is the worst app I've ever used",Negative
-"I'm furious about how this was handled",Negative
-"The instructions were confusing and useless",Negative
-"This is overpriced and low quality",Negative
-"I want a refund immediately",Negative
-"The battery dies within an hour",Negative
-"This experience was frustrating from start to end",Negative
-"The screen cracked on the first day",Negative
-"Terrible customer service, never again",Negative
-"The interface is buggy and unresponsive",Negative
-"I can't believe how bad this is",Negative
-"This was a huge disappointment",Negative
-"The product arrived broken",Negative
-"It's okay, nothing special",Neutral
-"The product works as described",Neutral
-"I received the package today",Neutral
-"The meeting is scheduled for 3pm",Neutral
-"This is a standard laptop with average specs",Neutral
-"The store opens at 9am",Neutral
-"It does what it's supposed to do",Neutral
-"The color is gray",Neutral
-"I used the app for an hour",Neutral
-"The report contains five sections",Neutral
-"This is similar to other products in its category",Neutral
-"The weather today is cloudy",Neutral
-"It took about ten minutes to set up",Neutral
-"The manual explains the basic functions",Neutral
-"This costs around fifty dollars",Neutral
-"The room has two windows",Neutral
-"It's an average phone with decent features",Neutral
-"The update was installed successfully",Neutral
-"I went to the store and bought groceries",Neutral
-"The presentation lasted one hour",Neutral
-"This is a normal day at work",Neutral
-"The package contains three items",Neutral
-"It functions adequately for basic tasks",Neutral
-"The website has a simple layout",Neutral
-"This is neither good nor bad",Neutral
-"I love the design but hate the performance",Mixed
-"The food was great but the service was slow",Mixed
-"I like the features but the app is very slow",Mixed
-"The screen is beautiful but the battery life is poor",Mixed
-"Great price, but the quality could be better",Mixed
-"The staff were friendly but the wait time was long",Mixed
-"I enjoyed the movie, though the ending was disappointing",Mixed
-"The camera is excellent but the software is buggy",Mixed
-"Good product overall, but customer support needs improvement",Mixed
-"The location is convenient, but the rooms are outdated",Mixed
+Totally satisfied with the taxi service,Positive
+Using this blender was painful,Negative
+The coffee machine is mentioned in section four,Neutral
+The design is beautiful and modern,Positive
+I would highly recommend the pizza to anyone,Positive
+The camera is useless and not worth the price,Negative
+"The battery looks superb, though the waiting time is extremely bad",Mixed
+The vacuum cleaner is excellent but the price could be better,Mixed
+Five stars for the pizza,Positive
+"Good idea, but the delivery time of the online store is cheap and flimsy",Mixed
+"After a week, the website is still brilliant",Positive
+Customer support is mentioned in section four,Neutral
+One star for this printer,Negative
+I can't recommend the pizza enough,Positive
+The keyboard was smooth,Positive
+"Stay away from this printer, it is a waste of money",Negative
+I compared the screen with two other options,Neutral
+"Everyone should try the online course, it is a pleasure to use",Positive
+The mattress turned out to be brilliant,Positive
+Everything arrived on time and in great condition,Positive
+I love the screen,Positive
+"Stay away from the taxi service, it is awful",Negative
+The review of this backpack is due on Monday,Neutral
+I want my money back for the restaurant,Negative
+I saw the online course on a shelf yesterday,Neutral
+The shipment is expected on Wednesday,Neutral
+"The screen is not bad at all, actually worth every penny",Positive
+The battery arrived in a cardboard box,Neutral
+The shop sells customer support next to the entrance,Neutral
+I noted the software update in my notes,Neutral
+The camera works worse than I expected,Negative
+I'm so impressed by the mobile game,Positive
+I would highly recommend the keyboard to anyone,Positive
+"The checkout process has well made features, but the user interface is awful",Mixed
+The camera was added to my cart,Neutral
+I would not recommend this smartwatch to anyone,Negative
+The keyboard is described in the manual,Neutral
+"This printer is fine in some ways, but the build quality is full of problems",Mixed
 "I appreciate the speed, but the design feels cheap",Mixed
-"The interface looks nice but is confusing to navigate",Mixed
-"The price is fair, although the build quality feels weak",Mixed
-"Loved the taste, but the portion size was too small",Mixed
-"The laptop is fast, but it overheats quickly",Mixed
-"Good customer service, but the product itself is mediocre",Mixed
-"The app is useful but drains the battery fast",Mixed
-"Nice features, but the price is too high",Mixed
-"The hotel was clean, but the staff seemed indifferent",Mixed
-"I like the concept, but the execution falls short",Mixed
-"The sound quality is great, but the design is bulky",Mixed
-"Solid performance, though the price feels unjustified",Mixed
-"The delivery was fast, but the packaging was damaged",Mixed
+I love this phone,Positive
+The screen is impressive,Positive
+I checked the app this morning,Neutral
+"Honestly, the online course is perfect",Positive
+"Honestly, the website is perfect",Positive
+"The price is delightful, yet this backpack is horrible in other ways",Mixed
+"I like the laptop, however the price is confusing",Mixed
+I'm so frustrated with the delivery service,Negative
+The screen is not worth it,Negative
+Really grateful for the camera,Positive
+Mixed feelings about the coffee machine: the customer support is well made but the rest is terrible,Mixed
+We have this jacket in the office,Neutral
+"Some parts of the restaurant are top notch, others are horrible",Mixed
+I checked the restaurant this morning,Neutral
+"I enjoyed the movie, though the ending was disappointing",Mixed
+The keyboard is frustrating,Negative
+The battery life is incredible,Positive
+The taxi service ruined my day,Negative
+"Honestly, the mattress is amazing",Positive
+Five stars for customer support,Positive
+"I enjoyed the mattress, although the battery life was a nightmare to use",Mixed
+This smartwatch is full of problems and frustrating,Negative
+"The online store is fine in some ways, but the sound quality is full of problems",Mixed
+"The restaurant is outstanding, but the user interface is full of problems",Mixed
+"Honestly, the pizza is unacceptable",Negative
+Customer support is listed on the second page,Neutral
+"I like the headphones, however the sound quality is very slow",Mixed
+I received the headphones today,Neutral
+The camera was very easy to use,Positive
+The review of the keyboard is due on Monday,Neutral
+We discussed the taxi service during the meeting,Neutral
+I took a photo of the software update,Neutral
+This printer ruined my day,Negative
+We have the pizza in the office,Neutral
+"The customer support is outstanding, yet the keyboard is awful in other ways",Mixed
+The restaurant was added to my cart,Neutral
+The laptop made my day,Positive
+The screen is extremely bad and disappointing,Negative
+"After a week, the online store is still frustrating",Negative
+The mattress arrived in a cardboard box,Neutral
+The online store turned out to be top notch,Positive
+The restaurant works better than I expected,Positive
+"Honestly, the online course is smooth",Positive
+"Some parts of this printer are beautiful, others are poorly made",Mixed
+"The restaurant is fine in some ways, but the user interface is unacceptable",Mixed
+"The taxi service looks great, though the customer support is extremely bad",Mixed
+This printer made my day,Positive
+I regret buying this,Negative
+"The hotel room looks reliable, though the waiting time is awful",Mixed
+We discussed this smartwatch during the meeting,Neutral
+"Some parts of the restaurant are a pleasure to use, others are disappointing",Mixed
+The taxi service is great and beautiful,Positive
+The report contains five sections,Neutral
+The password must have eight characters,Neutral
+Using the taxi service was a joy,Positive
+"The coffee machine has amazing features, but the portion size is unreliable",Mixed
+The app is mentioned in section four,Neutral
+"I enjoyed the coffee machine, although the design was cheap and flimsy",Mixed
+"Honestly, the delivery service is awful",Negative
+"The battery is worth every penny, but the battery life is disappointing",Mixed
+"After a week, the gym is still very slow",Negative
+"The gym is not bad at all, actually great",Positive
+The app is well made,Positive
+"The website is well made, but the waiting time is annoying",Mixed
+I want my money back for this backpack,Negative
+"The mobile game is not bad at all, actually worth every penny",Positive
+"It's okay, nothing special",Neutral
+The online store was a huge mistake,Negative
+The shop sells this smartwatch next to the entrance,Neutral
+I can't recommend the laptop enough,Positive
+"I like the website, however the warranty is not worth the price",Mixed
+"The headphones is fine in some ways, but the battery life is annoying",Mixed
+I compared the pizza with two other options,Neutral
+I would highly recommend this to everyone,Positive
+"The mattress is fine in some ways, but the warranty is a nightmare to use",Mixed
+"The taxi service is not bad at all, actually really good",Positive
+This backpack arrived in a cardboard box,Neutral
+We discussed the delivery service during the meeting,Neutral
+The file is saved in the documents folder,Neutral
+The tablet turned out to be amazing,Positive
+The mattress is mentioned in section four,Neutral
+I took a photo of this phone,Neutral
+This jacket is listed on the second page,Neutral
+"After a week, the headphones is still a waste of money",Negative
+"Some parts of the app are smooth, others are a total letdown",Mixed
+The hotel room is outstanding,Positive
+"The online course is reliable, but the setup process is extremely bad",Mixed
+"After a week, this phone is still disappointing",Negative
+The tablet is worth every penny but the waiting time could be better,Mixed
+"After a week, the camera is still poorly made",Negative
+"Good idea, but the portion size of the online course is unacceptable",Mixed
+I'm so impressed by the online store,Positive
+"I enjoyed the app, although the packaging was full of problems",Mixed
+The gym works better than I expected,Positive
+Mixed feelings about this smartwatch: the warranty is amazing but the rest is a waste of money,Mixed
+I noted the headphones in my notes,Neutral
+"The coffee machine looks reliable, though the delivery time is extremely bad",Mixed
+I can't recommend the mobile game enough,Positive
+"After a week, the mattress is still reliable",Positive
+"Stay away from this blender, it is very slow",Negative
+We have the screen in the office,Neutral
+The camera was mentioned in the weekly report,Neutral
+I have owned this phone for about two months,Neutral
+I would highly recommend the tablet to anyone,Positive
+I walked to the library after lunch,Neutral
+The online course is smooth,Positive
+"Honestly, the headphones is very easy to use",Positive
+I checked the online course this morning,Neutral
+The coffee machine is smooth but the customer support could be better,Mixed
+This backpack was fantastic,Positive
+This was a huge disappointment,Negative
+One star for the restaurant,Negative
+"After a week, this blender is still great",Positive
+"After a week, the delivery service is still perfect",Positive
+This experience was frustrating from start to end,Negative
+One star for the online store,Negative
+I want my money back for the keyboard,Negative
+The app works better than I expected,Positive
+The mobile game was disappointing,Negative
+The hotel room turned out to be beautiful,Positive
+"The hotel room is very easy to use, but the sound quality is unacceptable",Mixed
+"Honestly, the online course is cheap and flimsy",Negative
+We have customer support in the office,Neutral
+This blender turned out to be unreliable,Negative
+This jacket turned out to be top notch,Positive
+"This printer is fine in some ways, but the weight is very slow",Mixed
+I noted the taxi service in my notes,Neutral
+I'm so impressed by the camera,Positive
+The restaurant is listed on the second page,Neutral
+"The gym looks really good, though the customer support is very slow",Mixed
+The delivery service is superb but the warranty could be better,Mixed
+"The online store is fine in some ways, but the customer support is not worth the price",Mixed
+"Everyone should try customer support, it is wonderful",Positive
+I checked the pizza this morning,Neutral
+The coffee machine is fantastic,Positive
+The laptop was added to my cart,Neutral
+The taxi service turned out to be disappointing,Negative
+Really grateful for the checkout process,Positive
+Using the online course was painful,Negative
+The form must be submitted by Friday,Neutral
+The online course is overpriced,Negative
+"The price is overpriced, but the online course is smooth overall",Mixed
+We discussed customer support during the meeting,Neutral
+Really grateful for the headphones,Positive
+The taxi service arrived in a cardboard box,Neutral
+The tablet exceeded my expectations,Positive
+The website was a huge mistake,Negative
+"The battery has excellent features, but the price is unacceptable",Mixed
+"Stay away from this blender, it is unreliable",Negative
+I compared the restaurant with two other options,Neutral
+"The build quality is frustrating, but the vacuum cleaner is really good overall",Mixed
+"After a week, the restaurant is still a total letdown",Negative
+"Stay away from this blender, it is confusing",Negative
+Customer support is a total letdown and annoying,Negative
+"I enjoyed this printer, although the waiting time was confusing",Mixed
+This phone is not good at all,Negative
+"The gym is impressive, but the speed is a nightmare to use",Mixed
+I'm so impressed by the restaurant,Positive
+The review of the checkout process is due on Monday,Neutral
+Using the coffee machine was a joy,Positive
+I can't recommend the vacuum cleaner enough,Positive
+Using the mattress was painful,Negative
+Totally unsatisfied with the battery,Negative
+"The noise level is brilliant, yet the coffee machine is confusing in other ways",Mixed
+We have this smartwatch in the office,Neutral
+Totally satisfied with the online store,Positive
+I checked the online store this morning,Neutral
+The battery turned out to be a total letdown,Negative
+I absolutely love this product,Positive
+I can't recommend the online store enough,Positive
+"The headphones has superb features, but the setup process is unacceptable",Mixed
+"Some parts of the coffee machine are beautiful, others are extremely bad",Mixed
+"The app looks wonderful, though the weight is a nightmare to use",Mixed
+I hate this jacket,Negative
+"I enjoyed the battery, although the setup process was frustrating",Mixed
 "The book was informative, but the writing was dry",Mixed
+"Some parts of the laptop are brilliant, others are disappointing",Mixed
+The pizza was mentioned in the weekly report,Neutral
+I'm so impressed by the coffee machine,Positive
+"Honestly, the keyboard is perfect",Positive
+The restaurant is not good at all,Negative
+The checkout process was very slow,Negative
+The coffee machine turned out to be useless,Negative
+I saw this smartwatch on a shelf yesterday,Neutral
+Using the tablet was a joy,Positive
+"Honestly, the software update is very slow",Negative
+"I enjoyed the online store, although the delivery time was full of problems",Mixed
+One star for the online course,Negative
+I compared the app with two other options,Neutral
+I noted this backpack in my notes,Neutral
+The battery was a huge mistake,Negative
+"I enjoyed this backpack, although the price was horrible",Mixed
+The laptop was poorly made,Negative
+The headphones was delightful,Positive
+This jacket was a waste of money,Negative
+"I like this phone, however the delivery time is disappointing",Mixed
+I compared the taxi service with two other options,Neutral
+I want my money back for customer support,Negative
+"Honestly, the keyboard is excellent",Positive
+This jacket is on sale until Friday,Neutral
+Mixed feelings about the website: the noise level is perfect but the rest is cheap and flimsy,Mixed
+This phone is horrible and extremely bad,Negative
+"The mattress looks worth every penny, though the packaging is frustrating",Mixed
+I read about the hotel room yesterday,Neutral
+I noted customer support in my notes,Neutral
+The coffee machine turned out to be superb,Positive
+The package weighs two kilograms,Neutral
+"The checkout process is fine in some ways, but the user interface is poorly made",Mixed
+"Some parts of the camera are superb, others are disappointing",Mixed
+The online store turned out to be worth every penny,Positive
+"I enjoyed the delivery service, although the weight was awful",Mixed
+"The delivery time is superb, yet the vacuum cleaner is a total letdown in other ways",Mixed
+Using the checkout process was painful,Negative
+The screen is awful and annoying,Negative
+The checkout process works worse than I expected,Negative
+The pizza is amazing and very easy to use,Positive
+I hate the camera,Negative
+The hotel room is on sale until Friday,Neutral
+"After a week, the taxi service is still useless",Negative
+The headphones was added to my cart,Neutral
+This jacket is not good at all,Negative
+One star for the hotel room,Negative
+"I like the tablet, however the warranty is a total letdown",Mixed
+"Good idea, but the design of the online course is terrible",Mixed
+I would highly recommend this phone to anyone,Positive
+"The pizza looks beautiful, though the weight is terrible",Mixed
+I have owned the software update for about two months,Neutral
+One star for this phone,Negative
+The hotel room is confusing,Negative
+"This backpack is really good, but the customer support is frustrating",Mixed
+I checked this printer this morning,Neutral
+The battery is not good at all,Negative
+"Everyone should try the online store, it is beautiful",Positive
+I checked this blender this morning,Neutral
+The camera turned out to be cheap and flimsy,Negative
+One star for the battery,Negative
+I took a photo of the tablet,Neutral
+This is a standard laptop with average specs,Neutral
+"Honestly, the headphones is excellent",Positive
+"Stay away from the checkout process, it is annoying",Negative
+The pizza works worse than I expected,Negative
+The mattress is on sale until Friday,Neutral
+"The camera looks perfect, though the battery life is horrible",Mixed
+The headphones is not worth it,Negative
+"Everyone should try the gym, it is wonderful",Positive
+The taxi service is not worth the price and unacceptable,Negative
+"The vacuum cleaner looks perfect, though the sound quality is frustrating",Mixed
+We discussed the hotel room during the meeting,Neutral
+The coffee machine is terrible,Negative
+This blender is described in the manual,Neutral
+The online store is not good at all,Negative
+This smartwatch turned out to be reliable,Positive
+"After a week, the software update is still terrible",Negative
+The keyboard is available in three colors,Neutral
+"The noise level is a nightmare to use, but this printer is excellent overall",Mixed
+The laptop turned out to be beautiful,Positive
+"I like this backpack, however the user interface is annoying",Mixed
+Really grateful for the app,Positive
+I checked my email this morning,Neutral
+"Good idea, but the speed of the software update is a total letdown",Mixed
+"Some parts of this smartwatch are reliable, others are unacceptable",Mixed
+Mixed feelings about this printer: the user interface is reliable but the rest is annoying,Mixed
+Using the hotel room was a joy,Positive
+I took a photo of the online course,Neutral
+"The taxi service is very easy to use, but the noise level is frustrating",Mixed
+"Honestly, the mobile game is unreliable",Negative
+Totally unsatisfied with the vacuum cleaner,Negative
+This smartwatch works worse than I expected,Negative
+The website is not worth it,Negative
+The vacuum cleaner is available in three colors,Neutral
+The gym arrived in a cardboard box,Neutral
+"The speed is useless, but the battery is brilliant overall",Mixed
+"The waiting time is unreliable, but the battery is delightful overall",Mixed
+"The battery life is perfect, yet the headphones is extremely bad in other ways",Mixed
+We discussed the online store during the meeting,Neutral
+I'm so frustrated with this phone,Negative
+"Good idea, but the design of the restaurant is overpriced",Mixed
+Mixed feelings about the hotel room: the price is amazing but the rest is not worth the price,Mixed
+This phone is on sale until Friday,Neutral
+This backpack is brilliant but the user interface could be better,Mixed
+The camera is beautiful but the portion size could be better,Mixed
+The online course is mentioned in section four,Neutral
+The coffee machine is beautiful but the weight could be better,Mixed
+One star for the mobile game,Negative
+The checkout process is listed on the second page,Neutral
+"The delivery time is a pleasure to use, yet the battery is unacceptable in other ways",Mixed
+"Stay away from the coffee machine, it is confusing",Negative
+"The pizza is reliable, but the battery life is unreliable",Mixed
+I hate the headphones,Negative
+I hate the mobile game,Negative
+The app is reliable,Positive
+"Stay away from the hotel room, it is a waste of money",Negative
+"The keyboard has smooth features, but the waiting time is not worth the price",Mixed
+"Good idea, but the sound quality of this blender is very slow",Mixed
+"I enjoyed this backpack, although the warranty was terrible",Mixed
+I love the laptop,Positive
+I'm very disappointed with the gym,Negative
+The battery dies within an hour,Negative
+I compared the hotel room with two other options,Neutral
+"The restaurant has delightful features, but the setup process is annoying",Mixed
+Really grateful for the laptop,Positive
+"Honestly, the online store is cheap and flimsy",Negative
+"Honestly, the camera is top notch",Positive
+I'm so impressed by the battery,Positive
+I'm so impressed by the taxi service,Positive
+"The restaurant is fine in some ways, but the waiting time is unreliable",Mixed
+"The keyboard is smooth, but the delivery time is awful",Mixed
+The delivery service is not good at all,Negative
+"I enjoyed the taxi service, although the battery life was extremely bad",Mixed
+I'm really happy with this phone,Positive
+"The build quality is frustrating, but this phone is worth every penny overall",Mixed
+"Some parts of the vacuum cleaner are great, others are not worth the price",Mixed
+This printer is reliable but the battery life could be better,Mixed
+One star for the website,Negative
+Totally satisfied with the website,Positive
+The vacuum cleaner ruined my day,Negative
+"Honestly, customer support is poorly made",Negative
+Totally satisfied with this blender,Positive
+This backpack exceeded my expectations,Positive
+The checkout process was a huge mistake,Negative
+Totally unsatisfied with the delivery service,Negative
+This jacket was amazing,Positive
+"Good idea, but the user interface of this jacket is poorly made",Mixed
+"The mattress looks perfect, though the warranty is overpriced",Mixed
+"The mattress has very easy to use features, but the setup process is awful",Mixed
+The vacuum cleaner turned out to be very slow,Negative
+"The packaging is worth every penny, yet the mobile game is very slow in other ways",Mixed
+The delivery service is on sale until Friday,Neutral
+I hate this blender,Negative
+We discussed the laptop during the meeting,Neutral
+I would not recommend the website to anyone,Negative
+Customer support was added to my cart,Neutral
+"I like the software update, however the setup process is a total letdown",Mixed
+"The mattress is fantastic, but the noise level is a waste of money",Mixed
+Five stars for the app,Positive
+The delivery service is excellent but the user interface could be better,Mixed
+"The customer support is smooth, yet the restaurant is terrible in other ways",Mixed
+"I enjoyed customer support, although the user interface was unacceptable",Mixed
+Five stars for this backpack,Positive
+The tablet was beautiful,Positive
+"I enjoyed the headphones, although the waiting time was a nightmare to use",Mixed
+I can't recommend the taxi service enough,Positive
+The coffee machine is wonderful,Positive
+Totally satisfied with the keyboard,Positive
+Totally unsatisfied with the website,Negative
+Mixed feelings about the online course: the price is reliable but the rest is poorly made,Mixed
+I have owned the coffee machine for about two months,Neutral
+The mobile game is listed on the second page,Neutral
+"Good idea, but the warranty of the gym is full of problems",Mixed
+We have the keyboard in the office,Neutral
+"The setup process is frustrating, but the online store is amazing overall",Mixed
+We discussed the pizza during the meeting,Neutral
+Totally unsatisfied with the gym,Negative
+"The vacuum cleaner looks beautiful, though the build quality is disappointing",Mixed
+The website is available in three colors,Neutral
+I checked the hotel room this morning,Neutral
+"The setup process is unreliable, but the online store is impressive overall",Mixed
+Really grateful for the pizza,Positive
+"Honestly, customer support is smooth",Positive
+"Some parts of the headphones are very easy to use, others are frustrating",Mixed
+"The headphones is not bad at all, actually well made",Positive
+"The waiting time is outstanding, yet the keyboard is extremely bad in other ways",Mixed
+Using the vacuum cleaner was a joy,Positive
+I took a photo of the mattress,Neutral
+"Customer support is not bad at all, actually wonderful",Positive
+The keyboard is not worth it,Negative
+"The design is top notch, yet this printer is awful in other ways",Mixed
+I hate the website,Negative
+"After a week, the delivery service is still awful",Negative
+I would highly recommend the online course to anyone,Positive
+"The laptop is perfect, but the setup process is awful",Mixed
+This phone was a nightmare to use,Negative
+The battery was fantastic,Positive
+"After a week, the online course is still useless",Negative
+I saw the keyboard on a shelf yesterday,Neutral
+"Some parts of the coffee machine are worth every penny, others are horrible",Mixed
+I'm so impressed by the website,Positive
+I'm so impressed by the hotel room,Positive
+"I like the mobile game, however the weight is frustrating",Mixed
+I would not recommend the coffee machine to anyone,Negative
+"The delivery service looks beautiful, though the portion size is overpriced",Mixed
+"After a week, the vacuum cleaner is still perfect",Positive
+I'm very disappointed with the camera,Negative
+"The online course is fine in some ways, but the portion size is confusing",Mixed
+The mobile game is impressive,Positive
+The keyboard made my day,Positive
+This printer is poorly made and extremely bad,Negative
+The battery is on sale until Friday,Neutral
+I saw the vacuum cleaner on a shelf yesterday,Neutral
+One star for the delivery service,Negative
+I would highly recommend the laptop to anyone,Positive
+We discussed the software update during the meeting,Neutral
+The camera turned out to be a nightmare to use,Negative
+Customer support turned out to be wonderful,Positive
+"Some parts of the restaurant are wonderful, others are useless",Mixed
+This blender is overpriced,Negative
+"Good idea, but the price of the laptop is a total letdown",Mixed
+The shop sells the taxi service next to the entrance,Neutral
+I would not recommend the screen to anyone,Negative
+"Stay away from the gym, it is horrible",Negative
+The battery was confusing,Negative
+"Honestly, customer support is great",Positive
+We have the hotel room in the office,Neutral
+I love the pizza,Positive
+The vacuum cleaner was a huge mistake,Negative
+"Good idea, but the price of this backpack is a nightmare to use",Mixed
+"After a week, customer support is still horrible",Negative
+"Good idea, but the design of this phone is annoying",Mixed
+I would highly recommend the restaurant to anyone,Positive
+"I like this jacket, however the portion size is terrible",Mixed
+The mattress was added to my cart,Neutral
+I took a photo of the pizza,Neutral
+"The setup process is very easy to use, yet the screen is full of problems in other ways",Mixed
+"I like customer support, however the noise level is overpriced",Mixed
+The color is gray,Neutral
+"Honestly, the software update is fantastic",Positive
+The laptop was superb,Positive
+"Everyone should try this backpack, it is well made",Positive
+The app turned out to be really good,Positive
+"Terrible customer service, never again",Negative
+The meeting is scheduled for 3pm,Neutral
+The delivery service turned out to be brilliant,Positive
+I received the camera today,Neutral
+I took a photo of the app,Neutral
+This smartwatch is disappointing and a nightmare to use,Negative
+"I enjoyed the checkout process, although the build quality was extremely bad",Mixed
+"The website has perfect features, but the warranty is very slow",Mixed
+The keyboard is superb and very easy to use,Positive
+Mixed feelings about the software update: the user interface is smooth but the rest is very slow,Mixed
+The screen cracked on the first day,Negative
+Totally satisfied with this jacket,Positive
+Using the online course was a joy,Positive
+This is the worst app I've ever used,Negative
+I would highly recommend the taxi service to anyone,Positive
+The laptop ruined my day,Negative
+"The mattress looks top notch, though the build quality is horrible",Mixed
+The mattress is described in the manual,Neutral
+I'm really happy with the keyboard,Positive
+Mixed feelings about the hotel room: the setup process is great but the rest is useless,Mixed
+"This smartwatch has very easy to use features, but the delivery time is awful",Mixed
+I read about this blender yesterday,Neutral
+The tablet is available in three colors,Neutral
+"I like this blender, however the battery life is a nightmare to use",Mixed
+"The noise level is useless, but the laptop is perfect overall",Mixed
+I would not recommend the battery to anyone,Negative
+The coffee machine was a nightmare to use,Negative
+The restaurant was brilliant,Positive
+"The portion size is extremely bad, but the website is superb overall",Mixed
+"Stay away from this blender, it is disappointing",Negative
+Customer support works worse than I expected,Negative
+The pizza was fantastic,Positive
+The checkout process exceeded my expectations,Positive
+The online store is wonderful but the user interface could be better,Mixed
+"Everyone should try the headphones, it is great",Positive
+"The portion size is worth every penny, yet the coffee machine is poorly made in other ways",Mixed
+I read about this phone yesterday,Neutral
+"Stay away from this backpack, it is unreliable",Negative
+"I enjoyed the mobile game, although the noise level was not worth the price",Mixed
+"After a week, the checkout process is still a total letdown",Negative
+I received this smartwatch today,Neutral
+"The packaging is amazing, yet the tablet is useless in other ways",Mixed
+"The packaging is outstanding, yet the tablet is frustrating in other ways",Mixed
+I received the mattress today,Neutral
+The website is awful and confusing,Negative
+The restaurant was mentioned in the weekly report,Neutral
+I'm really happy with the coffee machine,Positive
+"Stay away from the coffee machine, it is not worth the price",Negative
+The tablet works worse than I expected,Negative
+The online store works better than I expected,Positive
+This phone is described in the manual,Neutral
+The review of the online store is due on Monday,Neutral
+"The warranty is confusing, but the pizza is delightful overall",Mixed
+"The screen is fine in some ways, but the waiting time is disappointing",Mixed
+The gym was confusing,Negative
+I'm so frustrated with this blender,Negative
+The gym works worse than I expected,Negative
+"The online store has a pleasure to use features, but the design is a total letdown",Mixed
+I would not recommend this printer to anyone,Negative
+Totally satisfied with the restaurant,Positive
+"Some parts of the software update are really good, others are annoying",Mixed
+This is overpriced and low quality,Negative
+"The laptop has amazing features, but the battery life is a total letdown",Mixed
+I hate the tablet,Negative
+"Good idea, but the weight of the vacuum cleaner is confusing",Mixed
+"Some parts of this jacket are well made, others are not worth the price",Mixed
+This backpack is described in the manual,Neutral
+The restaurant made my day,Positive
+The delivery service was extremely bad,Negative
+"Customer support has perfect features, but the speed is awful",Mixed
+The screen is fantastic but the portion size could be better,Mixed
+I'm so impressed by the keyboard,Positive
+"This jacket has a pleasure to use features, but the sound quality is full of problems",Mixed
+This blender is superb but the delivery time could be better,Mixed
+Mixed feelings about the battery: the warranty is smooth but the rest is not worth the price,Mixed
+The room is about four meters wide,Neutral
+The review of this printer is due on Monday,Neutral
+I'm so frustrated with the gym,Negative
+The store is closed on Sundays,Neutral
+I read about the delivery service yesterday,Neutral
+This printer is described in the manual,Neutral
+The restaurant is a waste of money,Negative
+I would not recommend the software update to anyone,Negative
+Using the keyboard was painful,Negative
+"The gym is not bad at all, actually impressive",Positive
+The online store exceeded my expectations,Positive
+"Honestly, this blender is a total letdown",Negative
+The gym is listed on the second page,Neutral
+"This blender looks wonderful, though the delivery time is a nightmare to use",Mixed
+The online course ruined my day,Negative
+Totally satisfied with the hotel room,Positive
+I'm really happy with this jacket,Positive
+I compared this printer with two other options,Neutral
+The hotel room exceeded my expectations,Positive
+I took a photo of the taxi service,Neutral
+We have the gym in the office,Neutral
+"The screen is fine in some ways, but the packaging is full of problems",Mixed
+"Honestly, this smartwatch is fantastic",Positive
+"The battery is fine in some ways, but the speed is unacceptable",Mixed
+The software requires a restart,Neutral
+We discussed the battery during the meeting,Neutral
+I saw this blender on a shelf yesterday,Neutral
+The pizza ruined my day,Negative
+"I like the tablet, however the speed is terrible",Mixed
+"The pizza is fine in some ways, but the setup process is full of problems",Mixed
+"This blender is outstanding, but the portion size is extremely bad",Mixed
+This jacket is a total letdown and useless,Negative
+I'm very disappointed with the hotel room,Negative
+"The price is worth every penny, yet the checkout process is cheap and flimsy in other ways",Mixed
+I saw the app on a shelf yesterday,Neutral
+I'm so impressed by this backpack,Positive
+"I like the checkout process, however the delivery time is a waste of money",Mixed
+The mattress is not worth it,Negative
+We have the restaurant in the office,Neutral
+The office is on the third floor,Neutral
+The screen is overpriced and disappointing,Negative
+"Good idea, but the portion size of the headphones is terrible",Mixed
+Mixed feelings about the coffee machine: the sound quality is well made but the rest is unreliable,Mixed
+The pizza is available in three colors,Neutral
+The shop sells the delivery service next to the entrance,Neutral
+I noted the online store in my notes,Neutral
+"Honestly, customer support is useless",Negative
+One star for the laptop,Negative
+The taxi service is unacceptable,Negative
+"The customer support is not worth the price, but the mobile game is amazing overall",Mixed
+The restaurant is useless,Negative
+"This blender looks worth every penny, though the portion size is full of problems",Mixed
+I have owned the website for about two months,Neutral
+"Everyone should try this blender, it is delightful",Positive
+The pizza is poorly made and confusing,Negative
+"The headphones is superb, but the warranty is unreliable",Mixed
+Mixed feelings about this blender: the noise level is impressive but the rest is not worth the price,Mixed
+"I enjoyed the mattress, although the design was full of problems",Mixed
+"I enjoyed the online course, although the user interface was a waste of money",Mixed
+I took a photo of the battery,Neutral
+Totally unsatisfied with the tablet,Negative
+I compared this phone with two other options,Neutral
+"Some parts of the battery are worth every penny, others are extremely bad",Mixed
+I have owned the app for about two months,Neutral
+"Good idea, but the waiting time of the tablet is unacceptable",Mixed
+"The delivery time is amazing, yet the gym is a total letdown in other ways",Mixed
+"The tablet is fine in some ways, but the waiting time is horrible",Mixed
+"The weight is a total letdown, but the pizza is beautiful overall",Mixed
+"The online course looks perfect, though the noise level is annoying",Mixed
+"The hotel room is great, but the portion size is extremely bad",Mixed
+"Some parts of the laptop are great, others are terrible",Mixed
+The checkout process is not good at all,Negative
+I would not recommend the laptop to anyone,Negative
+I want my money back for the coffee machine,Negative
+"The noise level is cheap and flimsy, but this printer is wonderful overall",Mixed
+"Honestly, the screen is top notch",Positive
+"Everyone should try the pizza, it is really good",Positive
+I'm so impressed by the gym,Positive
+The pizza is outstanding,Positive
+Totally satisfied with the pizza,Positive
+I saw the gym on a shelf yesterday,Neutral
+We have the mattress in the office,Neutral
+I want a refund immediately,Negative
+The course runs for six weeks,Neutral
+This backpack was added to my cart,Neutral
+"Stay away from the keyboard, it is a total letdown",Negative
+"The coffee machine is not bad at all, actually really good",Positive
+The vacuum cleaner is really good,Positive
+The staff were incredibly friendly,Positive
+"Good idea, but the waiting time of the software update is horrible",Mixed
+I checked the vacuum cleaner this morning,Neutral
+One star for this jacket,Negative
+We discussed this jacket during the meeting,Neutral
+Using this backpack was a joy,Positive
+"Good idea, but the user interface of the screen is useless",Mixed
+The vacuum cleaner turned out to be horrible,Negative
+"Stay away from this jacket, it is overpriced",Negative
+This printer is excellent and amazing,Positive
+"I like the online course, however the waiting time is terrible",Mixed
+"I like the taxi service, however the packaging is annoying",Mixed
+Using the delivery service was painful,Negative
+This jacket was frustrating,Negative
+Five stars for the gym,Positive
+The coffee machine works better than I expected,Positive
+This smartwatch works better than I expected,Positive
+I love the gym,Positive
+The screen arrived in a cardboard box,Neutral
+Customer support made my day,Positive
+The online store was very easy to use,Positive
+I noted the vacuum cleaner in my notes,Neutral
+"Everyone should try the restaurant, it is very easy to use",Positive
+The gym turned out to be a nightmare to use,Negative
+This printer is poorly made,Negative
+"The waiting time is unreliable, but the checkout process is smooth overall",Mixed
+The software update was a huge mistake,Negative
+The pizza is described in the manual,Neutral
+I'm so impressed by the delivery service,Positive
+"The tablet is fine in some ways, but the sound quality is annoying",Mixed
+I read about the restaurant yesterday,Neutral
+Really grateful for the keyboard,Positive
+I'm so frustrated with this printer,Negative
+Customer support was mentioned in the weekly report,Neutral
+The mobile game is impressive and beautiful,Positive
+"I like the camera, however the speed is cheap and flimsy",Mixed
+The shop sells the keyboard next to the entrance,Neutral
+"The website has well made features, but the user interface is awful",Mixed
+"Honestly, the headphones is useless",Negative
+The screen is mentioned in section four,Neutral
+I saw the pizza on a shelf yesterday,Neutral
+I love the mobile game,Positive
+"The customer support is unacceptable, but customer support is impressive overall",Mixed
+"Honestly, the software update is wonderful",Positive
+The mattress was a huge mistake,Negative
+I'm so impressed by this phone,Positive
+"This phone has superb features, but the warranty is a nightmare to use",Mixed
+The pizza is on sale until Friday,Neutral
+"Stay away from the pizza, it is unreliable",Negative
+I compared this backpack with two other options,Neutral
+I'm really happy with the mattress,Positive
+"The laptop looks reliable, though the warranty is useless",Mixed
+I read about customer support yesterday,Neutral
+I have owned the online store for about two months,Neutral
+The shop sells the checkout process next to the entrance,Neutral
+This phone ruined my day,Negative
+"The laptop is fine in some ways, but the sound quality is not worth the price",Mixed
+The mattress is poorly made,Negative
+"Everyone should try this printer, it is reliable",Positive
+The camera is excellent but the software is buggy,Mixed
+The vacuum cleaner is very easy to use but the warranty could be better,Mixed
+I'm so frustrated with the laptop,Negative
+Mixed feelings about the checkout process: the delivery time is superb but the rest is annoying,Mixed
+"Stay away from this printer, it is overpriced",Negative
+Really grateful for the battery,Positive
+"After a week, the gym is still frustrating",Negative
+"The noise level is smooth, yet the laptop is cheap and flimsy in other ways",Mixed
+"The hotel room has amazing features, but the warranty is horrible",Mixed
+I checked customer support this morning,Neutral
+We have the online course in the office,Neutral
+I checked the website this morning,Neutral
+The battery turned out to be confusing,Negative
+The taxi service is brilliant but the warranty could be better,Mixed
+Totally unsatisfied with the checkout process,Negative
+Really grateful for the gym,Positive
+"The taxi service has a pleasure to use features, but the user interface is extremely bad",Mixed
+One star for this blender,Negative
+I checked this smartwatch this morning,Neutral
+I took a photo of the online store,Neutral
+The app turned out to be very easy to use,Positive
+"Good idea, but the noise level of the vacuum cleaner is a nightmare to use",Mixed
+"The portion size is useless, but this phone is superb overall",Mixed
+One star for the keyboard,Negative
+I want my money back for the taxi service,Negative
+The vacuum cleaner turned out to be full of problems,Negative
+The delivery service is available in three colors,Neutral
+We discussed the coffee machine during the meeting,Neutral
+The vacuum cleaner is annoying and unreliable,Negative
+The restaurant turned out to be reliable,Positive
+The vacuum cleaner is well made but the build quality could be better,Mixed
+"Everyone should try the screen, it is beautiful",Positive
+"Everyone should try this printer, it is delightful",Positive
+I noted the mattress in my notes,Neutral
+We discussed the mobile game during the meeting,Neutral
+Mixed feelings about this smartwatch: the noise level is brilliant but the rest is overpriced,Mixed
+The online course arrived in a cardboard box,Neutral
+"Honestly, the laptop is wonderful",Positive
+I have owned the screen for about two months,Neutral
+The hotel room is mentioned in section four,Neutral
+"The checkout process has great features, but the waiting time is confusing",Mixed
+The laptop exceeded my expectations,Positive
+I took a photo of the mobile game,Neutral
+I'm so frustrated with the screen,Negative
+"The delivery time is disappointing, but the app is reliable overall",Mixed
+It took about ten minutes to set up,Neutral
+This jacket is not worth it,Negative
+"The screen is fine in some ways, but the waiting time is full of problems",Mixed
+The coffee machine exceeded my expectations,Positive
+Using the hotel room was painful,Negative
+Totally satisfied with the gym,Positive
+The battery exceeded my expectations,Positive
+I received this blender today,Neutral
+We have the website in the office,Neutral
+"Honestly, the website is outstanding",Positive
+The vacuum cleaner works better than I expected,Positive
+The product works as described,Neutral
+The delivery service exceeded my expectations,Positive
+I would highly recommend the battery to anyone,Positive
+I have owned the vacuum cleaner for about two months,Neutral
+Five stars for the checkout process,Positive
+The laptop was unreliable,Negative
+This jacket arrived in a cardboard box,Neutral
+This product broke after one use,Negative
+I'm really happy with the hotel room,Positive
+"Good idea, but the speed of this smartwatch is useless",Mixed
+The product arrived broken,Negative
+Using the software update was painful,Negative
+Totally unsatisfied with this printer,Negative
+The gym made my day,Positive
+"After a week, this phone is still beautiful",Positive
+This phone is delightful,Positive
+The presentation lasted one hour,Neutral
+It does what it's supposed to do,Neutral
+This smartwatch is available in three colors,Neutral
+This phone turned out to be cheap and flimsy,Negative
+Mixed feelings about the checkout process: the warranty is very easy to use but the rest is extremely bad,Mixed
+The coffee machine was unacceptable,Negative
+The vacuum cleaner is listed on the second page,Neutral
+"The waiting time is a total letdown, but this printer is really good overall",Mixed
+"Good idea, but the packaging of the taxi service is not worth the price",Mixed
+I received this backpack today,Neutral
+Using the website was a joy,Positive
+"The mattress is not bad at all, actually delightful",Positive
+"The gym is outstanding, but the sound quality is frustrating",Mixed
+The restaurant turned out to be disappointing,Negative
+Really grateful for the hotel room,Positive
+"The price is fair, although the build quality feels weak",Mixed
+"The website is not bad at all, actually smooth",Positive
+"Some parts of the headphones are perfect, others are a waste of money",Mixed
+The delivery was late and damaged,Negative
+I want my money back for the headphones,Negative
+The review of the headphones is due on Monday,Neutral
+The review of the screen is due on Monday,Neutral
+"This printer is great, but the user interface is unacceptable",Mixed
+"Everyone should try the coffee machine, it is great",Positive
+I'm very disappointed with customer support,Negative
+"I enjoyed the app, although the portion size was awful",Mixed
+I took a photo of the vacuum cleaner,Neutral
+The keyboard is amazing but the setup process could be better,Mixed
+"Honestly, the hotel room is useless",Negative
+The vacuum cleaner is mentioned in section four,Neutral
+I'm so frustrated with the checkout process,Negative
+The pizza turned out to be delightful,Positive
+Mixed feelings about the delivery service: the weight is impressive but the rest is annoying,Mixed
+I would highly recommend the delivery service to anyone,Positive
+The bus arrives every fifteen minutes,Neutral
+"The coffee machine is not bad at all, actually delightful",Positive
+The hotel room is not worth it,Negative
+The online course was mentioned in the weekly report,Neutral
+I went to the store and bought groceries,Neutral
+"I enjoyed customer support, although the waiting time was not worth the price",Mixed
+"The customer support is overpriced, but the mattress is a pleasure to use overall",Mixed
+"The sound quality is a pleasure to use, yet this printer is disappointing in other ways",Mixed
+The screen ruined my day,Negative
+The gym is smooth and great,Positive
+I read about this smartwatch yesterday,Neutral
+One star for this backpack,Negative
+The interface looks nice but is confusing to navigate,Mixed
+This jacket exceeded my expectations,Positive
+The online store works worse than I expected,Negative
+Mixed feelings about this blender: the portion size is wonderful but the rest is terrible,Mixed
+I checked the checkout process this morning,Neutral
+I hate the online store,Negative
+The class has thirty students,Neutral
+The battery is excellent,Positive
+The coffee machine was a huge mistake,Negative
+The software update is well made and delightful,Positive
+"Some parts of the pizza are beautiful, others are extremely bad",Mixed
+This printer turned out to be not worth the price,Negative
+The software update was excellent,Positive
+Using this printer was a joy,Positive
+"Stay away from the gym, it is confusing",Negative
+The checkout process is described in the manual,Neutral
+I would not recommend the hotel room to anyone,Negative
+The pizza was added to my cart,Neutral
+"I enjoyed this printer, although the setup process was terrible",Mixed
+The headphones was mentioned in the weekly report,Neutral
+I'm really happy with the restaurant,Positive
+Using the coffee machine was painful,Negative
+"Stay away from the headphones, it is awful",Negative
+"This backpack looks worth every penny, though the delivery time is a nightmare to use",Mixed
+"Good idea, but the sound quality of the headphones is confusing",Mixed
+I would not recommend the app to anyone,Negative
+I received the mobile game today,Neutral
+The online store turned out to be really good,Positive
+One star for the tablet,Negative
+The vacuum cleaner was added to my cart,Neutral
+The shop sells the battery next to the entrance,Neutral
+"The setup process is terrible, but this printer is brilliant overall",Mixed
+"The design is poorly made, but the tablet is superb overall",Mixed
+"Honestly, the screen is extremely bad",Negative
+This jacket is available in three colors,Neutral
+The review of the pizza is due on Monday,Neutral
+The checkout process is worth every penny but the customer support could be better,Mixed
+"After a week, the app is still overpriced",Negative
+I have owned the battery for about two months,Neutral
+The review of the online course is due on Monday,Neutral
+"After a week, this blender is still overpriced",Negative
+"I enjoyed the screen, although the build quality was poorly made",Mixed
+The pizza is not worth it,Negative
+I love this smartwatch,Positive
+I can't recommend the coffee machine enough,Positive
+The coffee machine is available in three colors,Neutral
+I read about the camera yesterday,Neutral
+"The laptop is fine in some ways, but the packaging is a nightmare to use",Mixed
+This smartwatch is described in the manual,Neutral
+"Stay away from the delivery service, it is very slow",Negative
+"The waiting time is very easy to use, yet this printer is useless in other ways",Mixed
+The shop sells the hotel room next to the entrance,Neutral
+"Some parts of the mobile game are smooth, others are disappointing",Mixed
+The coffee machine was a total letdown,Negative
+"I like the restaurant, however the customer support is poorly made",Mixed
+I read about the headphones yesterday,Neutral
+I hate the gym,Negative
+This jacket was mentioned in the weekly report,Neutral
+I would not recommend the taxi service to anyone,Negative
+I noted the camera in my notes,Neutral
+"Stay away from the online course, it is poorly made",Negative
+The checkout process is outstanding but the price could be better,Mixed
+"Stay away from the delivery service, it is terrible",Negative
+I'm so frustrated with customer support,Negative
+The camera was a huge mistake,Negative
+The mobile game turned out to be disappointing,Negative
+I can't stop recommending this app to friends,Positive
+The taxi service is described in the manual,Neutral
+I'm really happy with the headphones,Positive
+This blender was useless,Negative
+"The taxi service looks amazing, though the warranty is a nightmare to use",Mixed
+The taxi service was awful,Negative
+This jacket is great and well made,Positive
+"The vacuum cleaner is not bad at all, actually fantastic",Positive
+The mattress works better than I expected,Positive
+I saw the checkout process on a shelf yesterday,Neutral
+"Everyone should try this backpack, it is top notch",Positive
+"The mobile game is not bad at all, actually well made",Positive
+The online course is not good at all,Negative
+"The packaging is awful, but the screen is brilliant overall",Mixed
+The coffee machine is worth every penny and impressive,Positive
+I received the website today,Neutral
+The pizza was worth every penny,Positive
+"The screen looks worth every penny, though the customer support is a total letdown",Mixed
+I compared the mobile game with two other options,Neutral
+The taxi service is listed on the second page,Neutral
+Totally satisfied with the laptop,Positive
+"The weight is confusing, but customer support is smooth overall",Mixed
+The mobile game was poorly made,Negative
+The checkout process was great,Positive
+I noted the screen in my notes,Neutral
+I saw this printer on a shelf yesterday,Neutral
+I have owned customer support for about two months,Neutral
+"This phone has great features, but the customer support is extremely bad",Mixed
+"Stay away from the camera, it is horrible",Negative
+"The vacuum cleaner is reliable, but the customer support is awful",Mixed
+I'm very disappointed with the software update,Negative
+Best purchase I've made all year,Positive
+"I enjoyed the software update, although the battery life was useless",Mixed
+I checked this jacket this morning,Neutral
+Totally unsatisfied with the screen,Negative
+"After a week, the camera is still well made",Positive
+The phone has a black case,Neutral
+"The weight is excellent, yet the online course is disappointing in other ways",Mixed
+"Everyone should try this printer, it is excellent",Positive
+One star for the pizza,Negative
+I would highly recommend the screen to anyone,Positive
+The delivery service turned out to be a waste of money,Negative
+Really grateful for the restaurant,Positive
+Totally unsatisfied with this smartwatch,Negative
+"Some parts of the hotel room are superb, others are full of problems",Mixed
+The battery is listed on the second page,Neutral
+"Everyone should try the tablet, it is a pleasure to use",Positive
+The mattress is available in three colors,Neutral
+I saw the mobile game on a shelf yesterday,Neutral
+I can't recommend this printer enough,Positive
+I received customer support today,Neutral
+The app is useful but drains the battery fast,Mixed
+I saw the mattress on a shelf yesterday,Neutral
+The laptop was mentioned in the weekly report,Neutral
+This jacket is cheap and flimsy,Negative
+The restaurant exceeded my expectations,Positive
+The vacuum cleaner is very slow,Negative
+I'm so impressed by the screen,Positive
+The app is confusing,Negative
+Mixed feelings about the online course: the speed is excellent but the rest is frustrating,Mixed
+The keyboard was a huge mistake,Negative
+I received the taxi service today,Neutral
+The delivery service is excellent,Positive
+I'm so impressed by this blender,Positive
+"I enjoyed the headphones, although the build quality was terrible",Mixed
+I would highly recommend this blender to anyone,Positive
+I noted this smartwatch in my notes,Neutral
+I hate the online course,Negative
+The camera exceeded my expectations,Positive
+This exceeded all my expectations,Positive
+This smartwatch was a huge mistake,Negative
+"I like the vacuum cleaner, however the waiting time is a nightmare to use",Mixed
+The delivery service ruined my day,Negative
+Totally satisfied with customer support,Positive
+"Stay away from the online store, it is useless",Negative
+This jacket is described in the manual,Neutral
+"The software update looks superb, though the packaging is terrible",Mixed
+I want my money back for the laptop,Negative
+The camera ruined my day,Negative
+I'm really happy with the battery,Positive
+Using the mattress was a joy,Positive
+"The portion size is well made, yet customer support is cheap and flimsy in other ways",Mixed
+"The laptop is fast, but it overheats quickly",Mixed
+The battery is well made,Positive
+The camera is on sale until Friday,Neutral
+"The restaurant is not bad at all, actually superb",Positive
+Customer support turned out to be terrible,Negative
+The tablet is full of problems,Negative
+The checkout process is great but the battery life could be better,Mixed
+"Good idea, but the packaging of this printer is confusing",Mixed
+This backpack was unacceptable,Negative
+I have owned this printer for about two months,Neutral
+"Customer support has beautiful features, but the sound quality is a nightmare to use",Mixed
+This smartwatch is fantastic and wonderful,Positive
+"The website is brilliant, but the speed is useless",Mixed
+The app is on sale until Friday,Neutral
+"Everyone should try the online store, it is very easy to use",Positive
+"I enjoyed the battery, although the design was frustrating",Mixed
+"Some parts of this phone are worth every penny, others are a nightmare to use",Mixed
+I compared the delivery service with two other options,Neutral
+"Stay away from the pizza, it is a total letdown",Negative
+The taxi service is worth every penny and smooth,Positive
+I noted this jacket in my notes,Neutral
+The delivery service is beautiful,Positive
+I received the software update today,Neutral
+"I like the mattress, however the sound quality is poorly made",Mixed
+The software update arrived in a cardboard box,Neutral
+Using this smartwatch was painful,Negative
+I saw the screen on a shelf yesterday,Neutral
+This is amazing!,Positive
+I'm so frustrated with the mobile game,Negative
+Mixed feelings about this smartwatch: the waiting time is top notch but the rest is useless,Mixed
+Mixed feelings about this phone: the portion size is very easy to use but the rest is frustrating,Mixed
+"The headphones is not bad at all, actually smooth",Positive
+The coffee machine is on sale until Friday,Neutral
+The coffee machine made my day,Positive
+"Good idea, but the sound quality of the screen is annoying",Mixed
+I'm so impressed by customer support,Positive
+The online store ruined my day,Negative
+I hate this printer,Negative
+"The pizza has fantastic features, but the warranty is a total letdown",Mixed
+The keyboard is mentioned in section four,Neutral
+"I enjoyed the headphones, although the sound quality was a nightmare to use",Mixed
+The shop sells this jacket next to the entrance,Neutral
+This is a normal day at work,Neutral
+This backpack is not worth the price and confusing,Negative
+"The software update is fine in some ways, but the waiting time is confusing",Mixed
+I would not recommend the mattress to anyone,Negative
+The invoice number is printed at the top,Neutral
+Using the headphones was a joy,Positive
+I'm very disappointed with the app,Negative
+We discussed the gym during the meeting,Neutral
+The software update is listed on the second page,Neutral
+The app turned out to be fantastic,Positive
+"The weight is excellent, yet the hotel room is a total letdown in other ways",Mixed
+I'm really happy with the taxi service,Positive
+I can't recommend this jacket enough,Positive
+"This jacket is top notch, but the packaging is cheap and flimsy",Mixed
+The interface is buggy and unresponsive,Negative
+This phone was great,Positive
+I have owned this smartwatch for about two months,Neutral
+I'm so frustrated with the software update,Negative
+I compared customer support with two other options,Neutral
+"After a week, the camera is still perfect",Positive
+The battery turned out to be superb,Positive
+"Honestly, the software update is a pleasure to use",Positive
+I took a photo of this blender,Neutral
+The keyboard is listed on the second page,Neutral
+We have the online store in the office,Neutral
+The website has a simple layout,Neutral
+"Everyone should try the laptop, it is great",Positive
+This blender is available in three colors,Neutral
+The keyboard turned out to be smooth,Positive
+"The delivery was fast, but the packaging was damaged",Mixed
+"The design is horrible, but this phone is very easy to use overall",Mixed
+"Honestly, the mattress is horrible",Negative
+The headphones ruined my day,Negative
+"Good idea, but the speed of the delivery service is disappointing",Mixed
+I have owned the pizza for about two months,Neutral
+The camera is available in three colors,Neutral
+The camera is described in the manual,Neutral
+One star for the taxi service,Negative
+The software update is perfect but the build quality could be better,Mixed
+I'm really happy with the online course,Positive
+The software update exceeded my expectations,Positive
+The keyboard was beautiful,Positive
+Totally satisfied with the online course,Positive
+Mixed feelings about the mobile game: the weight is outstanding but the rest is frustrating,Mixed
+"The gym looks fantastic, though the delivery time is annoying",Mixed
+The pizza is wonderful and amazing,Positive
+The keyboard works worse than I expected,Negative
+This phone was mentioned in the weekly report,Neutral
+I read about the app yesterday,Neutral
+The vacuum cleaner arrived in a cardboard box,Neutral
+The weather today is cloudy,Neutral
+The room was booked for two nights,Neutral
+I received the online course today,Neutral
+I'm really happy with the gym,Positive
+I love the design but hate the performance,Mixed
+"Everyone should try the restaurant, it is excellent",Positive
+Totally satisfied with this backpack,Positive
+The software update is a total letdown,Negative
+"Everyone should try the checkout process, it is very easy to use",Positive
+The laptop is disappointing and a nightmare to use,Negative
+"Some parts of this printer are smooth, others are horrible",Mixed
+"Some parts of the website are superb, others are terrible",Mixed
+"Honestly, the hotel room is poorly made",Negative
+I love this blender,Positive
+"This smartwatch looks wonderful, though the setup process is terrible",Mixed
+The laptop is mentioned in section four,Neutral
+I received the vacuum cleaner today,Neutral
+"Honestly, the pizza is frustrating",Negative
+The laptop is superb and beautiful,Positive
+The screen was mentioned in the weekly report,Neutral
+This phone is mentioned in section four,Neutral
+The hotel room is listed on the second page,Neutral
+The battery is not worth it,Negative
+Customer support works better than I expected,Positive
+Mixed feelings about the vacuum cleaner: the speed is great but the rest is a nightmare to use,Mixed
+This backpack turned out to be cheap and flimsy,Negative
+"Some parts of the headphones are perfect, others are awful",Mixed
+"Good idea, but the customer support of the coffee machine is disappointing",Mixed
+I compared this blender with two other options,Neutral
+I checked the mattress this morning,Neutral
+"The restaurant is not bad at all, actually brilliant",Positive
+"After a week, the taxi service is still delightful",Positive
+"The customer support is smooth, yet the laptop is awful in other ways",Mixed
+The mobile game is described in the manual,Neutral
+"Some parts of the gym are worth every penny, others are terrible",Mixed
+"The camera is top notch, but the battery life is terrible",Mixed
+"Stay away from the tablet, it is unacceptable",Negative
+"Honestly, this phone is not worth the price",Negative
+I hate the mattress,Negative
+"I enjoyed this jacket, although the speed was cheap and flimsy",Mixed
+"The gym is amazing, but the sound quality is useless",Mixed
+I'm so frustrated with the online store,Negative
+"This smartwatch is fine in some ways, but the setup process is terrible",Mixed
+The software update is not good at all,Negative
+The vacuum cleaner is amazing but the warranty could be better,Mixed
+I want my money back for the checkout process,Negative
+Five stars for the screen,Positive
+"This backpack looks beautiful, though the portion size is annoying",Mixed
+I compared the website with two other options,Neutral
+"The software update looks very easy to use, though the battery life is overpriced",Mixed
+One star for the gym,Negative
+The gym was mentioned in the weekly report,Neutral
+The screen is amazing but the setup process could be better,Mixed
+"After a week, the delivery service is still delightful",Positive
+We have this phone in the office,Neutral
+"Some parts of the restaurant are great, others are awful",Mixed
+I can't recommend the online course enough,Positive
+I'm so frustrated with the pizza,Negative
+The mobile game arrived in a cardboard box,Neutral
+"Stay away from this smartwatch, it is a waste of money",Negative
+I'm really happy with the laptop,Positive
+Really grateful for the online course,Positive
+I took a photo of the screen,Neutral
+Totally unsatisfied with the online store,Negative
+"The hotel room is not bad at all, actually wonderful",Positive
+Using this phone was painful,Negative
+"Honestly, the gym is not worth the price",Negative
+"Honestly, the website is fantastic",Positive
+Worst experience ever,Negative
+"Some parts of this phone are impressive, others are a nightmare to use",Mixed
+This backpack turned out to be unreliable,Negative
+"After a week, the keyboard is still great",Positive
+This blender is well made but the battery life could be better,Mixed
+I love the online store,Positive
+"The build quality is cheap and flimsy, but the checkout process is fantastic overall",Mixed
+I would not recommend the keyboard to anyone,Negative
+I want my money back for the hotel room,Negative
+We discussed the app during the meeting,Neutral
+The gym is mentioned in section four,Neutral
+"Some parts of the battery are worth every penny, others are a total letdown",Mixed
+The camera is not worth it,Negative
+"This jacket looks really good, though the packaging is confusing",Mixed
+"After a week, the mattress is still smooth",Positive
+The review of the battery is due on Monday,Neutral
+"Honestly, this jacket is terrible",Negative
+The online course is listed on the second page,Neutral
+The shop sells this blender next to the entrance,Neutral
+I read about the screen yesterday,Neutral
+The software update is on sale until Friday,Neutral
+The shop sells the tablet next to the entrance,Neutral
+We discussed this phone during the meeting,Neutral
+Using customer support was a joy,Positive
+The app is available in three colors,Neutral
+"The coffee machine is really good, but the waiting time is extremely bad",Mixed
+The website is mentioned in section four,Neutral
+I'm so impressed by this printer,Positive
+"After a week, this printer is still poorly made",Negative
+"Honestly, the battery is wonderful",Positive
+The website turned out to be a waste of money,Negative
+The online course is available in three colors,Neutral
+I read about this jacket yesterday,Neutral
+I can't recommend the mattress enough,Positive
+I hate the pizza,Negative
+This printer is mentioned in section four,Neutral
+I read about the laptop yesterday,Neutral
+"Customer support has great features, but the design is poorly made",Mixed
+The keyboard is perfect and fantastic,Positive
+"Some parts of this phone are a pleasure to use, others are a waste of money",Mixed
+The gym is not good at all,Negative
+The battery was outstanding,Positive
+I would not recommend the restaurant to anyone,Negative
+"The keyboard is fine in some ways, but the speed is extremely bad",Mixed
+This backpack is mentioned in section four,Neutral
+I'm very disappointed with the checkout process,Negative
+I would not recommend the tablet to anyone,Negative
+This printer is available in three colors,Neutral
+Mixed feelings about the laptop: the setup process is beautiful but the rest is unreliable,Mixed
+"Good idea, but the warranty of the screen is horrible",Mixed
+I compared the checkout process with two other options,Neutral
+Customer support is wonderful but the noise level could be better,Mixed
+"The mobile game is fine in some ways, but the sound quality is overpriced",Mixed
+"The portion size is a waste of money, but the vacuum cleaner is reliable overall",Mixed
+The restaurant is mentioned in section four,Neutral
+"Good idea, but the warranty of this printer is extremely bad",Mixed
+"After a week, the delivery service is still not worth the price",Negative
+The online course is great but the speed could be better,Mixed
+"Some parts of the taxi service are perfect, others are unreliable",Mixed
+Using the keyboard was a joy,Positive
+I have owned the keyboard for about two months,Neutral
+"The speed is overpriced, but the headphones is excellent overall",Mixed
+The hotel room is smooth,Positive
+The headphones is amazing but the weight could be better,Mixed
+"After a week, the restaurant is still not worth the price",Negative
+Five stars for the keyboard,Positive
+"Good idea, but the design of the taxi service is a nightmare to use",Mixed
+"The vacuum cleaner looks smooth, though the price is overpriced",Mixed
+This jacket is terrible,Negative
+The website works worse than I expected,Negative
+"After a week, the screen is still a pleasure to use",Positive
+"After a week, the software update is still a waste of money",Negative
+I hate the delivery service,Negative
+The laptop is described in the manual,Neutral
+I compared this jacket with two other options,Neutral
+"Honestly, this backpack is well made",Positive
+"Stay away from the online course, it is terrible",Negative
+The shop sells the software update next to the entrance,Neutral
+We discussed the online course during the meeting,Neutral
+Mixed feelings about the online store: the battery life is reliable but the rest is cheap and flimsy,Mixed
+"Everyone should try the mattress, it is well made",Positive
+The mobile game is on sale until Friday,Neutral
+"The online store is fine in some ways, but the packaging is unreliable",Mixed
+"Everyone should try the taxi service, it is top notch",Positive
+I love how easy it is to use,Positive
+This jacket works worse than I expected,Negative
+The restaurant arrived in a cardboard box,Neutral
+This smartwatch exceeded my expectations,Positive
+The app works worse than I expected,Negative
+The tablet was a huge mistake,Negative
+The pizza arrived in a cardboard box,Neutral
+This blender is wonderful but the user interface could be better,Mixed
+I want my money back for this printer,Negative
+This smartwatch was mentioned in the weekly report,Neutral
+"The customer support is cheap and flimsy, but this printer is excellent overall",Mixed
+"Some parts of this blender are impressive, others are extremely bad",Mixed
+"The online store is amazing, but the noise level is useless",Mixed
+The software update is brilliant and impressive,Positive
+Great quality and worth the price,Positive
+The mattress is horrible,Negative
+The shop sells this printer next to the entrance,Neutral
+The shop sells the online store next to the entrance,Neutral
+I want my money back for the mattress,Negative
+I want my money back for the app,Negative
+"The price is outstanding, yet the laptop is not worth the price in other ways",Mixed
+"The gym is great, but the battery life is poorly made",Mixed
+I would highly recommend the mattress to anyone,Positive
+"Stay away from the app, it is a total letdown",Negative
+"The hotel was clean, but the staff seemed indifferent",Mixed
+"Some parts of the delivery service are fantastic, others are frustrating",Mixed
+"The screen looks well made, though the noise level is full of problems",Mixed
+Using this printer was painful,Negative
+The tablet is not good at all,Negative
+The restaurant is well made and very easy to use,Positive
+"The waiting time is very slow, but this printer is delightful overall",Mixed
+I'm very disappointed with the delivery service,Negative
+"The headphones is fine in some ways, but the customer support is a nightmare to use",Mixed
+Five stars for this phone,Positive
+"This printer is fine in some ways, but the weight is disappointing",Mixed
+The screen works better than I expected,Positive
+I read about the keyboard yesterday,Neutral
+"The user interface is superb, yet the taxi service is very slow in other ways",Mixed
+Customer support is a waste of money and a nightmare to use,Negative
+The website was added to my cart,Neutral
+"The waiting time is a total letdown, but the pizza is really good overall",Mixed
+The coffee machine is described in the manual,Neutral
+The headphones is perfect but the design could be better,Mixed
+The gym is available in three colors,Neutral
+It functions adequately for basic tasks,Neutral
+"The keyboard is fine in some ways, but the packaging is confusing",Mixed
+We discussed the headphones during the meeting,Neutral
+The online course is described in the manual,Neutral
+This backpack is full of problems and a waste of money,Negative
+"Honestly, the online course is unacceptable",Negative
+"Honestly, the software update is reliable",Positive
+The tablet was mentioned in the weekly report,Neutral
+I hate the restaurant,Negative
+Totally unsatisfied with the keyboard,Negative
+Mixed feelings about the laptop: the battery life is impressive but the rest is a total letdown,Mixed
+The battery is available in three colors,Neutral
+The screen is outstanding,Positive
+"The battery life is useless, but the mattress is great overall",Mixed
+This jacket was a total letdown,Negative
+Mixed feelings about the headphones: the customer support is very easy to use but the rest is a waste of money,Mixed
+The room has two windows,Neutral
+"The customer support is outstanding, yet the online course is disappointing in other ways",Mixed
+This printer is top notch but the customer support could be better,Mixed
+"The tablet has excellent features, but the delivery time is awful",Mixed
+I would not recommend the online course to anyone,Negative
+"The mobile game has delightful features, but the battery life is poorly made",Mixed
+The website was worth every penny,Positive
+This phone is unreliable and a waste of money,Negative
+The store opens at 9am,Neutral
+I had a great time using this,Positive
+"Honestly, the screen is great",Positive
+"I enjoyed the vacuum cleaner, although the portion size was very slow",Mixed
+"Good idea, but the build quality of the gym is terrible",Mixed
+"I enjoyed the mobile game, although the noise level was a total letdown",Mixed
+The gym is not worth it,Negative
+I'm very disappointed with the online store,Negative
+The delivery service made my day,Positive
+The online course was added to my cart,Neutral
+"The camera is not bad at all, actually beautiful",Positive
+"The delivery service is fine in some ways, but the user interface is cheap and flimsy",Mixed
+This smartwatch is disappointing and awful,Negative
+"Stay away from the pizza, it is confusing",Negative
+"I enjoyed the taxi service, although the battery life was a total letdown",Mixed
+The mattress works worse than I expected,Negative
+I can't recommend the restaurant enough,Positive
+I'm so frustrated with the mattress,Negative
+I took a photo of this backpack,Neutral
+The checkout process arrived in a cardboard box,Neutral
+"This printer looks really good, though the build quality is a waste of money",Mixed
+I would not recommend this backpack to anyone,Negative
+This smartwatch was added to my cart,Neutral
+The online course exceeded my expectations,Positive
+The app keeps crashing constantly,Negative
+"The speed is unreliable, but this jacket is top notch overall",Mixed
+"The camera is fine in some ways, but the customer support is extremely bad",Mixed
+The camera turned out to be unacceptable,Negative
+I love customer support,Positive
+Nothing about this works properly,Negative
+"This printer looks reliable, though the weight is awful",Mixed
+The delivery service is extremely bad,Negative
+We have this printer in the office,Neutral
+The shop sells the mobile game next to the entrance,Neutral
+The delivery service is listed on the second page,Neutral
+"The online store has reliable features, but the user interface is not worth the price",Mixed
+The review of this jacket is due on Monday,Neutral
+The restaurant is described in the manual,Neutral
+This blender turned out to be frustrating,Negative
+"The battery life is top notch, yet the checkout process is full of problems in other ways",Mixed
+The food was great but the service was slow,Mixed
+The mobile game ruined my day,Negative
+The tablet is fantastic but the setup process could be better,Mixed
+"I like the gym, however the sound quality is horrible",Mixed
+Totally unsatisfied with this blender,Negative
+"The battery life is a nightmare to use, but the website is reliable overall",Mixed
+I took a photo of the hotel room,Neutral
+Five stars for this jacket,Positive
+I'm really happy with the online store,Positive
+I checked the software update this morning,Neutral
+I have owned the online course for about two months,Neutral
+I'm so impressed by the vacuum cleaner,Positive
+"Good idea, but the sound quality of the app is terrible",Mixed
+Mixed feelings about the camera: the user interface is beautiful but the rest is not worth the price,Mixed
+The service was excellent and fast,Positive
+I took a photo of the delivery service,Neutral
+Really grateful for customer support,Positive
+"Some parts of customer support are excellent, others are overpriced",Mixed
+The screen made my day,Positive
+This blender is not worth it,Negative
+I have owned this blender for about two months,Neutral
+"After a week, this smartwatch is still outstanding",Positive
+I noted the delivery service in my notes,Neutral
+"Some parts of the screen are worth every penny, others are useless",Mixed
+"The location is convenient, but the rooms are outdated",Mixed
+I took a photo of this smartwatch,Neutral
+The app is superb and outstanding,Positive
+I'm so frustrated with the taxi service,Negative
+This costs around fifty dollars,Neutral
+I hate the laptop,Negative
+"I enjoyed the hotel room, although the user interface was useless",Mixed
+The delivery service was overpriced,Negative
+This printer was added to my cart,Neutral
+"Good customer service, but the product itself is mediocre",Mixed
+The mattress was full of problems,Negative
+The screen is on sale until Friday,Neutral
+I saw the tablet on a shelf yesterday,Neutral
+The hotel room was superb,Positive
+Customer support turned out to be brilliant,Positive
+"The pizza has excellent features, but the battery life is a waste of money",Mixed
+I would highly recommend the online store to anyone,Positive
+This blender is reliable,Positive
+The taxi service exceeded my expectations,Positive
+The online store is mentioned in section four,Neutral
+The software update is not worth the price and unacceptable,Negative
+The performance is super smooth,Positive
+"This phone is not bad at all, actually superb",Positive
+"The screen is fine in some ways, but the customer support is a total letdown",Mixed
+The app is a pleasure to use and smooth,Positive
+We have the headphones in the office,Neutral
+"Honestly, the laptop is amazing",Positive
+Mixed feelings about the mattress: the portion size is smooth but the rest is overpriced,Mixed
+This phone exceeded my expectations,Positive
+The headphones turned out to be well made,Positive
+"Honestly, the taxi service is superb",Positive
+"After a week, the battery is still full of problems",Negative
+Really grateful for this phone,Positive
+I took a photo of this printer,Neutral
+The shop sells the pizza next to the entrance,Neutral
+Mixed feelings about the software update: the packaging is really good but the rest is cheap and flimsy,Mixed
+"Honestly, the keyboard is frustrating",Negative
+The website ruined my day,Negative
+The camera is well made but the weight could be better,Mixed
+Really grateful for the taxi service,Positive
+"Everyone should try the taxi service, it is very easy to use",Positive
+"This blender is amazing, but the customer support is a nightmare to use",Mixed
+I'm very disappointed with the mattress,Negative
+I read about the website yesterday,Neutral
+I can't recommend the camera enough,Positive
+"The laptop is not bad at all, actually fantastic",Positive
+I hate the checkout process,Negative
+This jacket is mentioned in section four,Neutral
+I would not recommend the gym to anyone,Negative
+The headphones was a huge mistake,Negative
+"I like the online store, however the price is disappointing",Mixed
+This is exactly what I needed,Positive
+I'm very disappointed with the restaurant,Negative
+The online store arrived in a cardboard box,Neutral
+The vacuum cleaner exceeded my expectations,Positive
+Totally unsatisfied with this phone,Negative
+The hotel room works better than I expected,Positive
+"After a week, this smartwatch is still horrible",Negative
+Really grateful for the website,Positive
+I noted the restaurant in my notes,Neutral
+This phone turned out to be extremely bad,Negative
+"Honestly, this phone is beautiful",Positive
+The online course was a huge mistake,Negative
+Mixed feelings about the laptop: the speed is reliable but the rest is useless,Mixed
+"I enjoyed the restaurant, although the portion size was unreliable",Mixed
+Mixed feelings about the online course: the price is amazing but the rest is annoying,Mixed
+I would highly recommend this smartwatch to anyone,Positive
+The online store is superb but the warranty could be better,Mixed
+Using the mobile game was painful,Negative
+We have the delivery service in the office,Neutral
+This backpack is not worth it,Negative
+Five stars for the mattress,Positive
+The keyboard is a pleasure to use,Positive
+"Honestly, the online course is a waste of money",Negative
+I'm really happy with the vacuum cleaner,Positive
+I love the app,Positive
+I love the delivery service,Positive
+The checkout process is impressive and excellent,Positive
+"Some parts of the vacuum cleaner are fantastic, others are disappointing",Mixed
+We have the taxi service in the office,Neutral
+I love the battery,Positive
+Using the taxi service was painful,Negative
+"The design is great, yet the vacuum cleaner is not worth the price in other ways",Mixed
+"The delivery service has top notch features, but the packaging is unreliable",Mixed
+The online course is annoying,Negative
+"Stay away from the restaurant, it is very slow",Negative
+I would not recommend the checkout process to anyone,Negative
+"This smartwatch is fine in some ways, but the design is useless",Mixed
+This printer arrived in a cardboard box,Neutral
+"Everyone should try this jacket, it is beautiful",Positive
+One star for the camera,Negative
+"Everyone should try the checkout process, it is perfect",Positive
+I saw this phone on a shelf yesterday,Neutral
+The online course works better than I expected,Positive
+"Solid performance, though the price feels unjustified",Mixed
+The app is not good at all,Negative
+The app was really good,Positive
+"Everyone should try the restaurant, it is top notch",Positive
+The tablet made my day,Positive
+"I enjoyed the online store, although the price was useless",Mixed
+I hate this phone,Negative
+I'm very disappointed with the online course,Negative
+"This blender is not bad at all, actually beautiful",Positive
+Five stars for the camera,Positive
+I love the online course,Positive
+I'm so frustrated with the battery,Negative
+The camera turned out to be a waste of money,Negative
+"The pizza is not bad at all, actually very easy to use",Positive
+Five stars for the online course,Positive
+"Some parts of the software update are perfect, others are horrible",Mixed
+The headphones is on sale until Friday,Neutral
+"Honestly, the restaurant is frustrating",Negative
+The keyboard turned out to be beautiful,Positive
+"Honestly, the app is frustrating",Negative
+Using the tablet was painful,Negative
+The checkout process was mentioned in the weekly report,Neutral
+"The pizza has brilliant features, but the delivery time is very slow",Mixed
+"After a week, the tablet is still amazing",Positive
+"This smartwatch has outstanding features, but the build quality is a total letdown",Mixed
+I received the screen today,Neutral
+"The keyboard looks superb, though the battery life is overpriced",Mixed
+"After a week, the app is still brilliant",Positive
+"The tablet is fine in some ways, but the delivery time is annoying",Mixed
+I can't recommend the hotel room enough,Positive
+"The portion size is not worth the price, but this printer is well made overall",Mixed
+I would highly recommend this jacket to anyone,Positive
+I would not recommend the mobile game to anyone,Negative
+Five stars for the laptop,Positive
+The taxi service works worse than I expected,Negative
+I can't recommend this backpack enough,Positive
+The laptop is available in three colors,Neutral
+I took a photo of customer support,Neutral
+"Nice features, but the price is too high",Mixed
+I saw the coffee machine on a shelf yesterday,Neutral
+The headphones is listed on the second page,Neutral
+This backpack is frustrating,Negative
+This made my day so much better,Positive
+The train leaves at 6pm,Neutral
+The online course is fantastic,Positive
+This jacket was added to my cart,Neutral
+The charger has a standard USB port,Neutral
+I'm really happy with the delivery service,Positive
+"The software update has really good features, but the customer support is overpriced",Mixed
+I saw the software update on a shelf yesterday,Neutral
+I received the coffee machine today,Neutral
+The camera turned out to be useless,Negative
+We discussed the restaurant during the meeting,Neutral
+"Some parts of the online store are perfect, others are full of problems",Mixed
+The vacuum cleaner is extremely bad,Negative
+I'm so frustrated with the camera,Negative
+I like the features but the app is very slow,Mixed
+The vacuum cleaner is on sale until Friday,Neutral
+"The delivery time is full of problems, but the headphones is great overall",Mixed
+The website was a nightmare to use,Negative
+Mixed feelings about the delivery service: the delivery time is outstanding but the rest is full of problems,Mixed
+The software update is mentioned in section four,Neutral
+"Customer support has excellent features, but the waiting time is a total letdown",Mixed
+I have owned the laptop for about two months,Neutral
+The keyboard is perfect,Positive
+"I enjoyed the restaurant, although the price was extremely bad",Mixed
+"The battery looks delightful, though the warranty is confusing",Mixed
+Five stars for the website,Positive
+"I like the screen, however the design is a total letdown",Mixed
+"The vacuum cleaner is not bad at all, actually amazing",Positive
+The screen is not good at all,Negative
+This backpack turned out to be brilliant,Positive
+"This jacket is not bad at all, actually well made",Positive
+The website is described in the manual,Neutral
+I took a photo of the coffee machine,Neutral
+"The pizza is excellent, but the design is poorly made",Mixed
+Mixed feelings about this printer: the speed is brilliant but the rest is disappointing,Mixed
+"Everyone should try the camera, it is really good",Positive
+"Everyone should try the software update, it is well made",Positive
+The software update ruined my day,Negative
+Totally satisfied with the tablet,Positive
+One star for customer support,Negative
+The review of the vacuum cleaner is due on Monday,Neutral
+"Good idea, but the customer support of the software update is a total letdown",Mixed
+Mixed feelings about the checkout process: the noise level is worth every penny but the rest is horrible,Mixed
+The pizza is listed on the second page,Neutral
+I'm impressed with the build quality,Positive
+The tablet was added to my cart,Neutral
+"I like the checkout process, however the setup process is overpriced",Mixed
+This blender was reliable,Positive
+The online store is available in three colors,Neutral
+"The camera is not bad at all, actually really good",Positive
+"This blender is beautiful, but the customer support is useless",Mixed
+"Honestly, the coffee machine is impressive",Positive
+This smartwatch is not worth it,Negative
+Five stars for the restaurant,Positive
+The screen is described in the manual,Neutral
+The website is perfect but the delivery time could be better,Mixed
+"After a week, the software update is still a total letdown",Negative
+"I like this printer, however the sound quality is a waste of money",Mixed
+This blender is amazing but the design could be better,Mixed
+This phone is listed on the second page,Neutral
+This is similar to other products in its category,Neutral
+"Good idea, but the portion size of this blender is poorly made",Mixed
+"The camera looks smooth, though the customer support is full of problems",Mixed
+One star for the mattress,Negative
+"Honestly, this jacket is extremely bad",Negative
+I took a photo of this jacket,Neutral
+"After a week, the mobile game is still very easy to use",Positive
+The coffee machine was added to my cart,Neutral
+This printer was mentioned in the weekly report,Neutral
+The hotel room is available in three colors,Neutral
+"The headphones is fine in some ways, but the waiting time is horrible",Mixed
+"I like this jacket, however the design is overpriced",Mixed
+I can't recommend the website enough,Positive
+Totally satisfied with the app,Positive
+I saw customer support on a shelf yesterday,Neutral
+I read about the online course yesterday,Neutral
+"Stay away from this printer, it is a nightmare to use",Negative
+Customer support was rude and unhelpful,Negative
+"The restaurant looks smooth, though the warranty is poorly made",Mixed
+Mixed feelings about the restaurant: the customer support is impressive but the rest is terrible,Mixed
+Mixed feelings about the coffee machine: the warranty is very easy to use but the rest is a waste of money,Mixed
+I compared the online store with two other options,Neutral
+I would not recommend the delivery service to anyone,Negative
+Five stars for the taxi service,Positive
+"This jacket looks top notch, though the battery life is very slow",Mixed
+I want my money back for the gym,Negative
+The delivery service was a huge mistake,Negative
+The shop sells the vacuum cleaner next to the entrance,Neutral
+The review of the restaurant is due on Monday,Neutral
+Totally satisfied with the screen,Positive
+I saw the taxi service on a shelf yesterday,Neutral
+"Everyone should try the mattress, it is fantastic",Positive
+I read about the coffee machine yesterday,Neutral
+Totally unsatisfied with the software update,Negative
+"The gym is fine in some ways, but the price is overpriced",Mixed
+Using the gym was painful,Negative
+"The price is horrible, but the headphones is amazing overall",Mixed
+"The website is not bad at all, actually reliable",Positive
+"The mattress is not bad at all, actually excellent",Positive
+The website is excellent,Positive
+I love the coffee machine,Positive
+The hotel room was added to my cart,Neutral
+The battery is terrible and poorly made,Negative
+"The online course looks reliable, though the packaging is useless",Mixed
+"I enjoyed the online course, although the customer support was not worth the price",Mixed
+We have the checkout process in the office,Neutral
+This printer is not good at all,Negative
+I want my money back for the online store,Negative
+The app is listed on the second page,Neutral
+"Some parts of this backpack are beautiful, others are unreliable",Mixed
+"Stay away from this phone, it is disappointing",Negative
+"Some parts of customer support are reliable, others are useless",Mixed
+The online store was added to my cart,Neutral
+I'm really happy with the app,Positive
+"Everyone should try the camera, it is worth every penny",Positive
+The vacuum cleaner turned out to be brilliant,Positive
+Customer support solved my issue instantly,Positive
+This was a complete waste of money,Negative
+I'm so impressed by the online course,Positive
+The mattress is listed on the second page,Neutral
+"The user interface is impressive, yet the camera is confusing in other ways",Mixed
+The keyboard is not good at all,Negative
+"The headphones is reliable, but the setup process is unacceptable",Mixed
+"Honestly, this backpack is smooth",Positive
+The delivery service is mentioned in section four,Neutral
+Totally unsatisfied with the coffee machine,Negative
+I can't recommend the keyboard enough,Positive
+"This blender is not bad at all, actually well made",Positive
+This backpack works worse than I expected,Negative
+"This smartwatch has very easy to use features, but the price is a total letdown",Mixed
+The restaurant is really good but the speed could be better,Mixed
+The staff were friendly but the wait time was long,Mixed
+I'm really happy with this blender,Positive
+"I like this backpack, however the setup process is useless",Mixed
+I would not recommend the vacuum cleaner to anyone,Negative
+"The user interface is impressive, yet the gym is terrible in other ways",Mixed
+I'm really happy with the software update,Positive
+I'm so frustrated with the tablet,Negative
+I noted the keyboard in my notes,Neutral
+This smartwatch arrived in a cardboard box,Neutral
+"Honestly, the keyboard is very easy to use",Positive
+"I enjoyed the vacuum cleaner, although the user interface was terrible",Mixed
+It's an average phone with decent features,Neutral
+"Honestly, the gym is beautiful",Positive
+Customer support is described in the manual,Neutral
+"Stay away from the hotel room, it is poorly made",Negative
+"Stay away from the app, it is not worth the price",Negative
+I noted the gym in my notes,Neutral
+The gym was outstanding,Positive
+Customer support is brilliant but the waiting time could be better,Mixed
+"The headphones has wonderful features, but the packaging is full of problems",Mixed
+I took a photo of the restaurant,Neutral
+I'm so frustrated with the vacuum cleaner,Negative
+This blender is mentioned in section four,Neutral
+"The camera looks fantastic, though the noise level is a waste of money",Mixed
+"The laptop is top notch, but the noise level is horrible",Mixed
+"The vacuum cleaner has top notch features, but the noise level is annoying",Mixed
+The vacuum cleaner is not worth the price,Negative
+The software update is useless,Negative
+The laptop is on sale until Friday,Neutral
+I have owned this jacket for about two months,Neutral
+I can't recommend the software update enough,Positive
+"Honestly, the mobile game is annoying",Negative
+The app works perfectly every time,Positive
+The battery is mentioned in section four,Neutral
+"Honestly, the checkout process is terrible",Negative
+I compared the keyboard with two other options,Neutral
+Customer support is available in three colors,Neutral
+I received this phone today,Neutral
+"After a week, the battery is still amazing",Positive
+The online store is not worth it,Negative
+I want my money back for the website,Negative
+The headphones is not good at all,Negative
+"Everyone should try the screen, it is fantastic",Positive
+I'm very disappointed with this jacket,Negative
+I checked this backpack this morning,Neutral
+The gym exceeded my expectations,Positive
+This phone is delightful and excellent,Positive
+Customer support is not good at all,Negative
+The restaurant works worse than I expected,Negative
+"Honestly, the delivery service is a pleasure to use",Positive
+Using this jacket was painful,Negative
+Using the pizza was a joy,Positive
+I read about the vacuum cleaner yesterday,Neutral
+I compared the tablet with two other options,Neutral
+"Good idea, but the customer support of the battery is full of problems",Mixed
+This phone is terrible and overpriced,Negative
+"Some parts of the taxi service are brilliant, others are extremely bad",Mixed
+The review of the hotel room is due on Monday,Neutral
+This printer turned out to be fantastic,Positive
+Such a wonderful and smooth experience,Positive
+I hate the app,Negative
+The screen is listed on the second page,Neutral
+"Good idea, but the price of the online store is a total letdown",Mixed
+The review of the laptop is due on Monday,Neutral
+I'm so frustrated with the online course,Negative
+"Good idea, but the waiting time of the taxi service is poorly made",Mixed
+I love the mattress,Positive
+I would not recommend the pizza to anyone,Negative
+I received the package today,Neutral
+I would highly recommend the mobile game to anyone,Positive
+"This printer has outstanding features, but the weight is not worth the price",Mixed
+This smartwatch is reliable,Positive
+I can't recommend the checkout process enough,Positive
+Mixed feelings about the screen: the user interface is delightful but the rest is unreliable,Mixed
+This phone arrived in a cardboard box,Neutral
+The delivery service was added to my cart,Neutral
+Mixed feelings about the pizza: the sound quality is amazing but the rest is cheap and flimsy,Mixed
+I compared the vacuum cleaner with two other options,Neutral
+I can't recommend the battery enough,Positive
+The battery was very slow,Negative
+"The user interface is delightful, yet this blender is a waste of money in other ways",Mixed
+"Stay away from the gym, it is overpriced",Negative
+Customer support was really good,Positive
+I'm so frustrated with this smartwatch,Negative
+I saw the hotel room on a shelf yesterday,Neutral
+"I like this printer, however the noise level is confusing",Mixed
+I saw the delivery service on a shelf yesterday,Neutral
+The keyboard is great but the speed could be better,Mixed
+I noted the app in my notes,Neutral
+"I enjoyed the online store, although the build quality was horrible",Mixed
+"After a week, the app is still beautiful",Positive
+I have owned the camera for about two months,Neutral
+I read about the gym yesterday,Neutral
+We have the coffee machine in the office,Neutral
+The website was fantastic,Positive
+"The checkout process is not bad at all, actually perfect",Positive
+I want my money back for the tablet,Negative
+"The portion size is full of problems, but this backpack is delightful overall",Mixed
+Five stars for the coffee machine,Positive
+I have owned the gym for about two months,Neutral
+I read about the pizza yesterday,Neutral
+I checked the tablet this morning,Neutral
+We discussed the vacuum cleaner during the meeting,Neutral
+I hate the screen,Negative
+"Honestly, the taxi service is confusing",Negative
+I have owned the tablet for about two months,Neutral
+"Honestly, the laptop is not worth the price",Negative
+I'm very disappointed with the taxi service,Negative
+Really grateful for the mattress,Positive
+"After a week, the website is still annoying",Negative
+"This blender has impressive features, but the packaging is full of problems",Mixed
+This printer is on sale until Friday,Neutral
+The meeting starts at 10am,Neutral
+Totally satisfied with the mattress,Positive
+I checked the screen this morning,Neutral
+I have owned the mobile game for about two months,Neutral
+The website is beautiful and brilliant,Positive
+I compared the headphones with two other options,Neutral
+Using the laptop was painful,Negative
+"The screen has smooth features, but the speed is not worth the price",Mixed
+"The delivery time is smooth, yet the keyboard is overpriced in other ways",Mixed
+I'm so frustrated with the website,Negative
+"Great price, but the quality could be better",Mixed
+"The battery life is brilliant, yet this smartwatch is full of problems in other ways",Mixed
+I would not recommend this blender to anyone,Negative
+"Honestly, the tablet is unreliable",Negative
+"Honestly, the checkout process is top notch",Positive
+The pizza works better than I expected,Positive
+I used the app for an hour,Neutral
+The hotel room turned out to be outstanding,Positive
+The battery is a nightmare to use and poorly made,Negative
+The restaurant is a waste of money and horrible,Negative
+"Some parts of this smartwatch are well made, others are a total letdown",Mixed
+"Some parts of this backpack are a pleasure to use, others are a total letdown",Mixed
+I checked this phone this morning,Neutral
+I received the gym today,Neutral
+"The headphones is fine in some ways, but the delivery time is a total letdown",Mixed
+The hotel room was horrible,Negative
+"Everyone should try the software update, it is a pleasure to use",Positive
+The hotel room turned out to be annoying,Negative
+I noted the laptop in my notes,Neutral
+"The design is confusing, but the laptop is top notch overall",Mixed
+"Some parts of the gym are impressive, others are unacceptable",Mixed
+"I like the online course, however the sound quality is a nightmare to use",Mixed
+The laptop works worse than I expected,Negative
+The pizza is mentioned in section four,Neutral
+This jacket is a nightmare to use and full of problems,Negative
+I love the website,Positive
+"Honestly, the website is reliable",Positive
+The gym is a waste of money,Negative
+"The software update has superb features, but the warranty is a nightmare to use",Mixed
+The tablet is listed on the second page,Neutral
+This phone is not worth it,Negative
+"The noise level is perfect, yet customer support is annoying in other ways",Mixed
+I received the tablet today,Neutral
+"Some parts of the checkout process are outstanding, others are overpriced",Mixed
+The vacuum cleaner works worse than I expected,Negative
+I read about the checkout process yesterday,Neutral
+The shop sells the screen next to the entrance,Neutral
+I saw the camera on a shelf yesterday,Neutral
+The taxi service was poorly made,Negative
+"The app is outstanding, but the build quality is full of problems",Mixed
+The delivery service is described in the manual,Neutral
+I would not recommend customer support to anyone,Negative
+I would highly recommend the website to anyone,Positive
+This backpack is available in three colors,Neutral
+I took a photo of the camera,Neutral
+I'm so impressed by the software update,Positive
+We have the camera in the office,Neutral
+The battery made my day,Positive
+It is raining outside today,Neutral
+Customer support is confusing,Negative
+The online store made my day,Positive
+The vacuum cleaner was mentioned in the weekly report,Neutral
+The keyboard arrived in a cardboard box,Neutral
+The website is poorly made,Negative
+Totally unsatisfied with the hotel room,Negative
+This jacket is smooth,Positive
+The website was confusing,Negative
+"After a week, the software update is still a nightmare to use",Negative
+The headphones exceeded my expectations,Positive
+The food was cold and tasteless,Negative
+"Stay away from the camera, it is unreliable",Negative
+"After a week, this blender is still confusing",Negative
+Really grateful for this backpack,Positive
+I would highly recommend customer support to anyone,Positive
+This jacket is delightful but the warranty could be better,Mixed
+The website made my day,Positive
+This is neither good nor bad,Neutral
+I have owned this backpack for about two months,Neutral
+The laptop is not good at all,Negative
+I'm extremely disappointed with the service,Negative
+The review of the delivery service is due on Monday,Neutral
+"The warranty is very easy to use, yet customer support is not worth the price in other ways",Mixed
+The battery is outstanding but the customer support could be better,Mixed
+The gym is described in the manual,Neutral
+The restaurant turned out to be well made,Positive
+The software update is described in the manual,Neutral
+I want my money back for this smartwatch,Negative
+The tablet is on sale until Friday,Neutral
+I want my money back for the software update,Negative
+I received the keyboard today,Neutral
+"I enjoyed the app, although the portion size was confusing",Mixed
+"Good idea, but the build quality of the taxi service is horrible",Mixed
+The update was installed successfully,Neutral
+I received the app today,Neutral
+I'm really happy with customer support,Positive
+The screen is beautiful but the battery life is poor,Mixed
+The camera is great and top notch,Positive
+"The headphones looks excellent, though the noise level is cheap and flimsy",Mixed
+This blender was poorly made,Negative
+This blender is extremely bad,Negative
+This backpack works better than I expected,Positive
+The screen turned out to be delightful,Positive
+The manual explains the basic functions,Neutral
+The laptop is great,Positive
+The screen is very easy to use,Positive
+The headphones is outstanding and well made,Positive
+The screen exceeded my expectations,Positive
+I would not recommend this jacket to anyone,Negative
+I would highly recommend the coffee machine to anyone,Positive
+"I like the hotel room, however the battery life is very slow",Mixed
+The taxi service made my day,Positive
+Totally satisfied with this printer,Positive
+"I enjoyed the restaurant, although the weight was awful",Mixed
+The package contains three items,Neutral
+"Stay away from the screen, it is overpriced",Negative
+I can't recommend the gym enough,Positive
+The keyboard turned out to be useless,Negative
+"Good idea, but the customer support of the vacuum cleaner is unreliable",Mixed
+Amazing value for money,Positive
+The review of the software update is due on Monday,Neutral
+I checked the battery this morning,Neutral
+Really grateful for the mobile game,Positive
+The restaurant was outstanding,Positive
+The vacuum cleaner is not worth it,Negative
+"Good idea, but the weight of the checkout process is confusing",Mixed
+Using the screen was painful,Negative
+We have the mobile game in the office,Neutral
+Mixed feelings about this backpack: the sound quality is superb but the rest is confusing,Mixed
+"The setup process is poorly made, but this backpack is reliable overall",Mixed
+I'm so frustrated with this backpack,Negative
+Five stars for the battery,Positive
+I saw this backpack on a shelf yesterday,Neutral
+The tablet arrived in a cardboard box,Neutral
+Five stars for the software update,Positive
+I would highly recommend the hotel room to anyone,Positive
+The headphones works better than I expected,Positive
+It is a regular Tuesday afternoon,Neutral
+"Honestly, this printer is overpriced",Negative
+The review of this blender is due on Monday,Neutral
+The gym is disappointing,Negative
+This printer is listed on the second page,Neutral
+"Honestly, the vacuum cleaner is amazing",Positive
+The shop sells the app next to the entrance,Neutral
+I'm so frustrated with the hotel room,Negative
+The taxi service was added to my cart,Neutral
+The delivery service is perfect but the user interface could be better,Mixed
+The shop sells the mattress next to the entrance,Neutral
+The taxi service is top notch and outstanding,Positive
+"The laptop has perfect features, but the noise level is poorly made",Mixed
+"This jacket is superb, but the weight is a nightmare to use",Mixed
+Using the website was painful,Negative
+This smartwatch ruined my day,Negative
+I saw the battery on a shelf yesterday,Neutral
+The tablet is top notch but the waiting time could be better,Mixed
+"After a week, the camera is still beautiful",Positive
+The coffee machine is really good but the build quality could be better,Mixed
+The battery was superb,Positive
+"Good idea, but the customer support of the battery is overpriced",Mixed
 "Great idea, but poorly implemented",Mixed
+"This backpack has amazing features, but the portion size is poorly made",Mixed
+Using the restaurant was a joy,Positive
+I have owned the restaurant for about two months,Neutral
+This blender exceeded my expectations,Positive
+"The laptop looks very easy to use, though the user interface is overpriced",Mixed
+I took a photo of the laptop,Neutral
+I'm really happy with this backpack,Positive
+Five stars for this printer,Positive
+Totally unsatisfied with this backpack,Negative
+"The build quality is a pleasure to use, yet the restaurant is overpriced in other ways",Mixed
+"Good idea, but the warranty of the software update is unacceptable",Mixed
+"Good product overall, but customer support needs improvement",Mixed
+The report has twelve pages,Neutral
+One star for the software update,Negative
+The software update is not worth it,Negative
+The tablet is described in the manual,Neutral
+Customer support is delightful and superb,Positive
+Mixed feelings about the tablet: the price is reliable but the rest is a total letdown,Mixed
+"I like the software update, however the waiting time is poorly made",Mixed
+"The warranty is wonderful, yet the pizza is useless in other ways",Mixed
+"I enjoyed the laptop, although the weight was confusing",Mixed
+The review of the coffee machine is due on Monday,Neutral
+Mixed feelings about the camera: the delivery time is smooth but the rest is cheap and flimsy,Mixed
+"Good idea, but the noise level of the keyboard is a waste of money",Mixed
+One star for the headphones,Negative
+"Honestly, the online course is a nightmare to use",Negative
+The online course is impressive but the setup process could be better,Mixed
+We discussed the screen during the meeting,Neutral
+The headphones is worth every penny and top notch,Positive
+I noted the online course in my notes,Neutral
+I'm really happy with the website,Positive
+The battery was mentioned in the weekly report,Neutral
+I noted the hotel room in my notes,Neutral
+"The checkout process is not bad at all, actually brilliant",Positive
+Customer support was very slow,Negative
+I'm so happy with the results,Positive
+The food was delicious and fresh,Positive
+"The keyboard is beautiful, but the user interface is terrible",Mixed
+"The online store looks reliable, though the design is cheap and flimsy",Mixed
+"This jacket is fine in some ways, but the customer support is overpriced",Mixed
+"Stay away from the vacuum cleaner, it is annoying",Negative
+Five stars for the tablet,Positive
+The checkout process made my day,Positive
+"This backpack is not bad at all, actually great",Positive
+The mobile game was a huge mistake,Negative
+The app arrived in a cardboard box,Neutral
+Fantastic experience from start to finish,Positive
+We have this blender in the office,Neutral
+Using the vacuum cleaner was painful,Negative
+The online store was mentioned in the weekly report,Neutral
+I checked the gym this morning,Neutral
+"Honestly, the battery is fantastic",Positive
+Really grateful for the screen,Positive
+The app was added to my cart,Neutral
+This printer was a huge mistake,Negative
+The website is not good at all,Negative
+The mattress is extremely bad,Negative
+The restaurant is available in three colors,Neutral
+"This jacket looks impressive, though the weight is terrible",Mixed
+The laptop is listed on the second page,Neutral
+This smartwatch is on sale until Friday,Neutral
+I compared this smartwatch with two other options,Neutral
+The mobile game exceeded my expectations,Positive
+Customer support is brilliant and smooth,Positive
+Customer support is not worth it,Negative
+I'm really happy with the pizza,Positive
+The laptop was top notch,Positive
+The app is worth every penny and well made,Positive
+The hotel room works worse than I expected,Negative
+Mixed feelings about the gym: the weight is amazing but the rest is terrible,Mixed
+Mixed feelings about the delivery service: the setup process is fantastic but the rest is very slow,Mixed
+"The restaurant looks amazing, though the weight is awful",Mixed
+"I like this smartwatch, however the speed is cheap and flimsy",Mixed
+"Everyone should try the hotel room, it is beautiful",Positive
+"The website is worth every penny, but the speed is full of problems",Mixed
+I read about the battery yesterday,Neutral
+Totally satisfied with the vacuum cleaner,Positive
+The software update works better than I expected,Positive
+This phone was added to my cart,Neutral
+"Loved the taste, but the portion size was too small",Mixed
+"After a week, the hotel room is still full of problems",Negative
+Five stars for the headphones,Positive
+The delivery service is beautiful and superb,Positive
+This phone turned out to be confusing,Negative
+The online course is on sale until Friday,Neutral
+"The price is unreliable, but the delivery service is beautiful overall",Mixed
+"Some parts of the laptop are a pleasure to use, others are poorly made",Mixed
+The delivery service works better than I expected,Positive
+I compared the coffee machine with two other options,Neutral
+Really grateful for the online store,Positive
+I hate the battery,Negative
+The laptop is not worth it,Negative
+I checked the camera this morning,Neutral
+I received this printer today,Neutral
+The instructions were confusing and useless,Negative
+The tablet is mentioned in section four,Neutral
+"The taxi service is not bad at all, actually superb",Positive
+I read about the mattress yesterday,Neutral
+This blender was a huge mistake,Negative
+I compared the camera with two other options,Neutral
+"I enjoyed the laptop, although the user interface was overpriced",Mixed
+I saw this jacket on a shelf yesterday,Neutral
+The battery is described in the manual,Neutral
+"The warranty is horrible, but the headphones is well made overall",Mixed
+The vacuum cleaner is top notch and impressive,Positive
+The battery is very slow,Negative
+I would not recommend the camera to anyone,Negative
+I checked the taxi service this morning,Neutral
+"After a week, the coffee machine is still cheap and flimsy",Negative
+Mixed feelings about the taxi service: the warranty is delightful but the rest is unreliable,Mixed
+"Good idea, but the setup process of the mattress is overpriced",Mixed
+I took a photo of the website,Neutral
+The pizza is well made but the packaging could be better,Mixed
+The hotel room is top notch and beautiful,Positive
+Using the checkout process was a joy,Positive
+"The sound quality is great, but the design is bulky",Mixed
+The taxi service is beautiful,Positive
+I can't recommend the delivery service enough,Positive
+Totally unsatisfied with the pizza,Negative
+Totally unsatisfied with the online course,Negative
+The review of the app is due on Monday,Neutral
+The review of the camera is due on Monday,Neutral
+"Some parts of the website are delightful, others are terrible",Mixed
+The review of the gym is due on Monday,Neutral
+"The weight is very slow, but the checkout process is delightful overall",Mixed
+"Stay away from the online course, it is unreliable",Negative
+The taxi service is mentioned in section four,Neutral
+"Stay away from the app, it is overpriced",Negative
+Really grateful for the tablet,Positive
+I'm really happy with this smartwatch,Positive
+The screen was added to my cart,Neutral
+The website turned out to be perfect,Positive
+The shop sells the restaurant next to the entrance,Neutral
+"Good idea, but the warranty of the laptop is annoying",Mixed
+This backpack is overpriced,Negative
+I have owned the headphones for about two months,Neutral
+The hotel room ruined my day,Negative
+"The sound quality is a nightmare to use, but this backpack is fantastic overall",Mixed
+"After a week, the app is still terrible",Negative
+"Honestly, the restaurant is overpriced",Negative
+"Stay away from the delivery service, it is extremely bad",Negative
+This blender works worse than I expected,Negative
+The app exceeded my expectations,Positive
+The mobile game turned out to be a waste of money,Negative
+"The sound quality is disappointing, but the screen is excellent overall",Mixed
+The website arrived in a cardboard box,Neutral
+"The software update is not bad at all, actually delightful",Positive
+Totally satisfied with the checkout process,Positive
+The taxi service was a huge mistake,Negative
+The online course is top notch,Positive
+This phone is awful,Negative
+The mattress is brilliant but the customer support could be better,Mixed
+This backpack is on sale until Friday,Neutral
+"The coffee machine looks reliable, though the portion size is disappointing",Mixed
+The tablet is not worth it,Negative
+"Everyone should try this smartwatch, it is amazing",Positive
+"Everyone should try the pizza, it is impressive",Positive
+I received the pizza today,Neutral
+"I enjoyed the software update, although the waiting time was awful",Mixed
+"The mobile game is fine in some ways, but the price is a total letdown",Mixed
+"The website looks worth every penny, though the setup process is overpriced",Mixed
+"Everyone should try the gym, it is beautiful",Positive
+Using the online store was a joy,Positive
+The mobile game turned out to be poorly made,Negative
+I noted this blender in my notes,Neutral
+"I enjoyed the laptop, although the customer support was disappointing",Mixed
+"Some parts of this smartwatch are superb, others are annoying",Mixed
+"Honestly, the mobile game is reliable",Positive
+I'm very disappointed with the tablet,Negative
+I'm so impressed by the laptop,Positive
+I received the battery today,Neutral
+"Some parts of this blender are perfect, others are poorly made",Mixed
+I cooked rice for dinner,Neutral
+The delivery service was mentioned in the weekly report,Neutral
+"The restaurant is beautiful, but the noise level is cheap and flimsy",Mixed
+"This jacket has really good features, but the delivery time is useless",Mixed
+The event takes place in the main hall,Neutral
+The software update works worse than I expected,Negative
+I'm furious about how this was handled,Negative
+The software update is available in three colors,Neutral
+The coffee machine is not good at all,Negative
+"The online store is wonderful, but the portion size is very slow",Mixed
+I received this jacket today,Neutral
+The quality is terrible,Negative
+The website was annoying,Negative
+"The battery life is worth every penny, yet the app is annoying in other ways",Mixed
+"Everyone should try this jacket, it is wonderful",Positive
+The software update was perfect,Positive
+Five stars for this smartwatch,Positive
+The hotel room was a huge mistake,Negative
+"The app is not bad at all, actually excellent",Positive
+"Everyone should try the tablet, it is very easy to use",Positive
+The keyboard is beautiful but the delivery time could be better,Mixed
+The mobile game is a pleasure to use and excellent,Positive
+This smartwatch was not worth the price,Negative
+"I like the concept, but the execution falls short",Mixed
+This printer works worse than I expected,Negative
+The camera is very easy to use,Positive
+I'm so impressed by this smartwatch,Positive
+I'm very disappointed with the battery,Negative
+The online store is impressive but the price could be better,Mixed
+The software update was added to my cart,Neutral
+One star for the vacuum cleaner,Negative
+This printer is wonderful,Positive
+"I enjoyed the mobile game, although the price was useless",Mixed
+I saw the headphones on a shelf yesterday,Neutral
+We discussed this printer during the meeting,Neutral
+The gym is perfect but the speed could be better,Mixed
+I'm so frustrated with the coffee machine,Negative
+The delivery service is full of problems,Negative
+I checked the laptop this morning,Neutral
+The software update made my day,Positive
+"Stay away from the laptop, it is terrible",Negative
+"I like the hotel room, however the speed is confusing",Mixed
+The shop sells this backpack next to the entrance,Neutral
+The online store was fantastic,Positive
+The gym is on sale until Friday,Neutral
+We have the tablet in the office,Neutral
+Totally satisfied with the headphones,Positive
+I'm very disappointed with the pizza,Negative
+The checkout process is available in three colors,Neutral
+I hate how slow this is,Negative
+The app is described in the manual,Neutral
+This blender is listed on the second page,Neutral
+I checked the delivery service this morning,Neutral
+The hotel room was mentioned in the weekly report,Neutral
+Using this blender was a joy,Positive
+"Some parts of this printer are great, others are full of problems",Mixed
+I can't believe how bad this is,Negative
+The checkout process is useless,Negative
+I can't recommend the tablet enough,Positive
+This blender turned out to be confusing,Negative
+"I like the vacuum cleaner, however the user interface is extremely bad",Mixed
+The mattress is not good at all,Negative
+I'm very disappointed with the screen,Negative
+I received the restaurant today,Neutral
+"Some parts of the restaurant are really good, others are very slow",Mixed
+The delivery service works worse than I expected,Negative
+I can't recommend this blender enough,Positive
+We discussed the tablet during the meeting,Neutral
